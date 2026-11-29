@@ -1,5 +1,8 @@
 # Common Altitude 2027: working execution package
 
+**November 19 owner editions.** Preserve the original three owner files in `decks/`. Keep the November proposal and brief in the ignored local `decks/owner-editions/` folder. The 17-slide proposal uses an organizer-funded percentage of completed art sales in exchange for space. Agree and fund any actual rate before quoting terms. October references below to 10–20% of event profit describe the older model. See the [owner review](../07-Owner-Pitch-Review-2026-11-19.md) for image sources and proposed terms.
+
+
 Latest user scope, October 24, 2026: create a full creative/brand system, marketing plan, PRD/business plan, owner/partner/other useful pitch decks, proposed event week, geographically organized art-partner research, hiring sequence and day-by-day/week-by-week action plan. This explicitly supersedes earlier research-and-wait limits **for creating these deliverables**. Finish the package. Do not stop at research or ask again whether to draft it.
 
 ## Package history and status

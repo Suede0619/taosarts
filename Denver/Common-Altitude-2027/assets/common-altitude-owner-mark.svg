@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Common Altitude, gallery monogram</title>
+  <g fill="#193A35">
+    <path d="M6 29 50 4 91 27 77 35 50 20 20 37Z"/>
+    <path d="M6 35 20 43 20 66 48 82 48 98 6 74Z"/>
+    <path fill-rule="evenodd" d="M26 64 58 29 94 72 80 80 71 69 48 82 36 75 62 60 57 53 36 70Z"/>
+    <path d="M53 85 74 73 83 83 53 100Z"/>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 # Finance, underwriting and cash control
 
+The November owner proposal uses a negotiated share of qualifying art sales as a venue cost. The October model below covers the earlier profit-sharing scenario. For the cost per percentage point and funding decision, see the [owner-pitch review](../../07-Owner-Pitch-Review-2026-11-19.md).
+
 **Working proposal, October 24, 2026.** All values are assumptions in USD. Read [generated results](../data/financial-results.md) and [monthly cash CSV](../data/monthly-cash.csv). The prior Denver $750,000 sensitivity was a smaller unpriced illustration. This proposed 60-space edition uses a new $1,550,000 envelope. The repository retains the earlier research and model.
 
 ## Six financial measures

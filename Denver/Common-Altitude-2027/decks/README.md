@@ -1,6 +1,6 @@
 # Presentation package
 
-Eight designed presentations: **seven audience-specific pitch decks plus one brand-direction deck**, **101 slides total**. Each has an editable PowerPoint, fixed-layout PDF and readable Markdown slide script. The decks contain no third-party artwork or partner logo.
+The published series contains **seven audience-specific pitch decks and one brand-direction deck**, with **101 slides** across eight presentations. Each has an editable PowerPoint, fixed-layout PDF and readable Markdown slide script. The local `owner-editions/` folder holds the November 17-slide proposal and six-slide brief for private owner review. Both include labeled AI studies that use property and museum photographs. [Image credits and review](../../07-Owner-Pitch-Review-2026-11-19.md)
 
 | Audience | PDF | Editable PowerPoint | Script |
 |---|---|---|---|
@@ -17,7 +17,7 @@ Eight designed presentations: **seven audience-specific pitch decks plus one bra
 
 These proposal decks include editable PowerPoints, PDFs and slide scripts. They are suitable for reviewing or presenting the **conditional concept and next decision**. They do not create the missing venue/date/partner/funding commitments. The owner deck asks for a bounded investigation. It does not present a booked full-building event.
 
-Public versions use role titles for current participants. A local ignored owner version includes the supplied proposed team mapping. It is not on GitHub and still requires role/wording review before external use. Public artifacts contain no NDA portfolio images or private contacts.
+Public versions use role titles for current participants. The superseded October local owner version includes the supplied proposed team mapping. It is not on GitHub and still requires role/wording review before external use. Public artifacts contain no NDA portfolio images or private contacts.
 
 Before sending: verify sender/contact, recipient/authority, current model/status, accepted team credits, relevant permissions and the intended ask. The later public launch/catalogue requires actual confirmed work/site/date and consumer terms.
 

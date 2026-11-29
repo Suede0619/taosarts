@@ -1,5 +1,7 @@
 # Original working brand assets
 
+The November owner presentation uses a new gallery monogram. [Vector master](common-altitude-owner-mark.svg) · [Transparent PNG](common-altitude-owner-mark.png). The October brand presentation and poster below document the earlier identity.
+
 Created for this proposal. The assets contain no third-party artwork, artist likeness, partner logo or building photograph.
 
 - [Abstract mark](common-altitude-mark.svg)

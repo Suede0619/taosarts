@@ -1,5 +1,7 @@
 # Denver Energy Center: site evidence and summer 2027 uncertainties
 
+November 19 update: reported office leasing at 1675 Broadway and the residential construction overlap both affect a summer footprint. See the [owner-pitch review](07-Owner-Pitch-Review-2026-11-19.md).
+
 **October 24, 2026. Research only.** This records the physical/site questions that a later proposal must resolve. It does not recommend a duration, floor plan, attendee capacity, price, program or event budget.
 
 ## Properties under discussion

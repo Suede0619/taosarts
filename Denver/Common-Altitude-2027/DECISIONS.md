@@ -1,5 +1,7 @@
 # Working decisions, assumptions and authority
 
+**November 19 owner discussion.** The November owner proposal asks for a rent-free defined space, an organizer-funded percentage of qualifying completed art sales and a project preview. Rate and funding are open. The October profit-sharing illustration below is a separate scenario. [November owner-pitch review](../07-Owner-Pitch-Review-2026-11-19.md)
+
 **Version 0.1, October 24, 2026.** The latest user instruction authorizes creation of this comprehensive planning/brand/presentation package. It does not approve the event, select a legally cleared mark or authorize external action.
 
 ## Controlling constraints

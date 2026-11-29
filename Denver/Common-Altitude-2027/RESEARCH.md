@@ -1,5 +1,7 @@
 # Research and evidence register
 
+The November [owner-pitch review](../07-Owner-Pitch-Review-2026-11-19.md) documents the newer property and City checks and the image sources used for the owner presentation.
+
 **Cut-off: October 24, 2026.** This package builds on the [preceding Denver research](../Summer-2027-Fair-Research/README.md), which remains a dated source. This register and [the CSV](data/source-index.csv) list new partner and context sources.
 
 There are **97 current indexed source URLs**: 72 partner references and 25 context/professional references. The private capture contains 98 retrieval records, including an initial incorrect DAVA domain preserved as an explicit failed attempt before correction to davarts.org. Of those requests, 88 returned HTTP 200. Nine returned non-200 bodies and one failed without a body. Web-reader extracts and earlier dated source material supplement blocked pages. HTTP 200 does not prove complete dynamic/paywalled content or current availability.

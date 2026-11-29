@@ -1,4 +1,22 @@
-# Execution-package handoff: October 24, 2026
+# Common Altitude execution-package handoff
+
+## November 29, 2026 · Publication and validation
+
+The [owner-pitch review](../07-Owner-Pitch-Review-2026-11-19.md) and original November monogram belong to the public package. Both November editions stay in the ignored local `decks/owner-editions/` folder pending property image permissions. The validator can check the public package on its own and includes both private editions when present.
+
+The [November 29 validation report](data/package-validation.json) records eight public presentations with 101 pages, two local owner editions with 23 pages and 97 verified source hashes. The financial and scheduling checks passed.
+
+## November 19, 2026 · Owner deck restoration and full proposal
+
+Restored the original 17-slide [PDF](decks/01-Owner-and-Venue.pdf), PowerPoint and Markdown from Git. All three match their committed bytes. The local 17-slide November proposal and six-slide brief each have slide data, PowerPoint, PDF and Markdown files. The November builder writes to the specified edition folder. The restored original series contains eight presentations and 101 slides.
+
+The full proposal covers the program, buyer targets, venue fee alternatives, budget and financing stress, property exposure, operating roles, City review and six-week feasibility decision. Commercial terms, dates, funding, footprint and approvals are still open. All 17 expanded slides were visually inspected. The package checks include the restored series and both November editions.
+
+## November 19, 2026 · Owner edition
+
+The first November owner deck was a six-slide brief with a new [gallery monogram](assets/common-altitude-owner-mark.svg). The 6-page script, PPTX and PDF lead with the exchange for space, owner-controlled project exposure and one site visit. Both AI interior studies identify the artwork. The [review](../07-Owner-Pitch-Review-2026-11-19.md) records the fee basis, cash implications, City sources and image credits. The legacy profit-sharing model still describes its October scenario. Confirm the new rate, funding, footprint, dates, insurance and agency path before committing.
+
+All six rendered pages passed visual review. The package checks cover eight matching PDF/PPTX pairs and 90 pages. `tools/build_owner_deck.py` rebuilds just this edition. The former private named-team deck is historical. No external distribution took place.
 
 Baseline before this task: ART main `450ce9d22eeb454bf619d6d95c834233638e8b3a`, origin `https://github.com/Suede0619/taosarts.git`. Work stayed in ART. Read [AGENTS](AGENTS.md), [README](README.md), [decisions](DECISIONS.md) and [document register](DOCUMENT-REGISTER.md).
 

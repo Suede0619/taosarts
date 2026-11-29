@@ -8,6 +8,7 @@ from pptx import Presentation
 
 BASE=Path(__file__).resolve().parents[1]
 PRIVATE=BASE/"private"
+OWNER_EDITIONS=BASE/"decks"/"owner-editions"
 PRIVACY_TERMS=PRIVATE/"privacy-terms.json"
 terms=json.loads(PRIVACY_TERMS.read_text()) if PRIVACY_TERMS.exists() else []
 NAME=re.compile(r"\b(?:"+"|".join(re.escape(t) for t in terms)+r")\b",re.I) if terms else re.compile(r"(?!x)x")
@@ -15,7 +16,10 @@ def readcsv(name):
     with (BASE/"data"/name).open() as f:return list(csv.DictReader(f))
 def norm(t):return re.sub(r"[^a-z0-9]","",t.lower())
 def main():
-    public=[p for p in BASE.rglob("*") if p.is_file() and "private" not in p.relative_to(BASE).parts and "__pycache__" not in p.parts]
+    public=[p for p in BASE.rglob("*")
+            if p.is_file() and "private" not in p.relative_to(BASE).parts
+            and OWNER_EDITIONS not in p.parents and "__pycache__" not in p.parts
+            and p.name != ".DS_Store" and not p.name.startswith("~$")]
     errors=[];links=0
     for p in public:
         if p.suffix in [".md",".json",".csv",".py",".svg",".txt"]:
@@ -60,9 +64,21 @@ def main():
         with p.open() as f:assert len(list(csv.reader(f)))==1
     for p in (BASE/"assets").glob("*.svg"):ET.fromstring(p.read_text())
     manifest=json.loads((BASE/"data/deck-manifest.json").read_text())
-    assert len(manifest)==8 and sum(r["slides"] for r in manifest)==101
+    deck_inputs=json.loads((BASE/"data/decks.json").read_text())
+    slide_counts={deck["id"]:len(deck["slides"]) for deck in deck_inputs}
+    slide_counts["00-Creative-Direction"]=7
+    assert {r["id"]:r["slides"] for r in manifest}==slide_counts and len(manifest)==8
     pages=0;text_checks=0
-    for r in manifest:
+    editions=[]
+    for folder in ("full-proposal","six-slide-brief"):
+        edition=OWNER_EDITIONS/folder
+        if not edition.is_dir():
+            continue
+        data=json.loads((edition/"slides.json").read_text())
+        stem=edition.relative_to(BASE/"decks")/data["id"]
+        editions.append({"id":str(stem),"slides":len(data["slides"]),
+                         "pptx":str(stem.with_suffix(".pptx")),"pdf":str(stem.with_suffix(".pdf"))})
+    for r in manifest + editions:
         ppt=BASE/"decks"/r["pptx"];pdf=BASE/"decks"/r["pdf"]
         prs=Presentation(ppt);doc=fitz.open(pdf)
         assert len(prs.slides)==len(doc)==r["slides"],r["id"]
@@ -101,13 +117,14 @@ def main():
                 assert len(p.read_bytes())==r["bytes"]
                 assert sha256(p.read_bytes()).hexdigest()==r["sha256"],r["id"]
                 source_hashes+=1
-    report={"as_of":"2026-10-24","public_files_checked":len(public),"relative_links_checked":links,"private_privacy_terms_configured":bool(terms),
+    report={"as_of":date.today().isoformat(),"public_files_checked":len(public),"relative_links_checked":links,"private_privacy_terms_configured":bool(terms),
             "finance_cases":len(cases),"financial_stress_cases":len(readcsv("financial-stress.csv")),
             "months":len(cash),"daily_actions":len(daily),"weekly_records":len(weekly),
             "partner_records":len(partners),"indexed_sources":len(sources),"retained_source_body_hashes_verified":source_hashes,
             "program_records":len(program),"paid_workshop_sessions":50,"workshop_planning_seats":1000,
             "guided_departure_records":len(tours),"guided_theoretical_seats":7200,
-            "blank_schemas":len(templates),"public_presentations":len(manifest),"public_pdf_pages":pages,
+            "blank_schemas":len(templates),"public_presentations":len(manifest),"public_pdf_pages":sum(r["slides"] for r in manifest),
+            "local_owner_editions_checked":len(editions),"local_owner_pdf_pages_checked":pages-sum(r["slides"] for r in manifest),
             "pptx_text_shapes_checked_against_pdf":text_checks,"errors":errors,
             "limits":"Technical/content consistency checks do not validate demand, safe/legal capacity, rights, costs, funding, partner availability or lawful distributions."}
     if errors:print(json.dumps(report,indent=2));raise SystemExit(1)

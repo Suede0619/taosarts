@@ -1,4 +1,22 @@
-# Denver workflow handoff: October 25, 2026
+# Denver workflow handoff
+
+## November 29, 2026 · Owner-pitch documents
+
+The public [owner-pitch review](07-Owner-Pitch-Review-2026-11-19.md) records the proposed sales-based venue fee and site-walk agenda. The November slide decks and their inputs stay in the ignored local `Common-Altitude-2027/decks/owner-editions/` folder while property image permissions are open. The package validator checks the eight published decks and checks the two November editions when their local files are present.
+
+## November 19, 2026 · Owner deck restoration and full proposal
+
+Restored the original 17-slide [PDF](Common-Altitude-2027/decks/01-Owner-and-Venue.pdf), PowerPoint and Markdown from Git. All three match their committed bytes. The local 17-slide November proposal and six-slide brief each have slide data, PowerPoint, PDF and Markdown files. The November builder writes to the specified edition folder. The restored original series contains eight presentations and 101 slides.
+
+The full proposal covers the program, buyer targets, venue fee alternatives, budget and financing stress, property exposure, operating roles, City review and six-week feasibility decision. Commercial terms, dates, funding, footprint and approvals are still open. All 17 expanded slides were visually inspected. The package checks include the restored series and both November editions.
+
+## November 19, 2026 · Building-owner review
+
+The six-slide owner brief requests a half-hour walk. The [review and source notes](07-Owner-Pitch-Review-2026-11-19.md) cover owner compensation, leasing exposure, construction, current tenancy and City coordination. The artwork percentage is an open negotiation. The October profit-share model covers a different arrangement.
+
+The image archive records 67 source URLs and 61 distinct contents. The local folder under Common-Altitude-2027 is `private/owner-2026-11-19/`. The owner edition uses a new monogram, two identified AI installation studies and two property photographs. All six rendered owner pages were inspected. The package validator passed across the eight presentations, 90 pages and 97 retained proposal-source hashes. Separate checks matched 288 discovery source hashes and 67 retained summer-research hashes. All Denver public Markdown file targets resolved.
+
+Next evidence comes from the owner and property team: current room access, construction and tenant windows, an authorized counterpart and an applicable City review path. Rate, funding source and signed license remain open. The deck and image collection are for local private owner review.
 
 ## October 25 audience and pitch preparation
 

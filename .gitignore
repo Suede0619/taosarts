@@ -7,6 +7,9 @@ __pycache__/
 *.pyc
 .venv/
 
+# November owner editions contain property imagery for private review
+/Denver/Common-Altitude-2027/decks/owner-editions/
+
 # Independent prototype repository, including older local checkout locations
 /sw-arts-website/
 /SouthwestArts/sw-arts-website/

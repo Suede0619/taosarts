@@ -1,5 +1,7 @@
 # COMMON ALTITUDE: working brand book
 
+The November owner presentation uses the [gallery monogram](../assets/common-altitude-owner-mark.svg) in forest green with warm paper, Baskerville headings and Helvetica Neue text. This book documents the October direction.
+
 **Version 0.1, October 24, 2026.** Recommended identity system for review. The names and marks need clearance. The document establishes no artist, institution, venue or sponsor endorsement. The separate Southwest Art website design is unchanged.
 
 ## Foundation

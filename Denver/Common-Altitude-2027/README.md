@@ -14,6 +14,7 @@ Comprehensive working creative, business and execution package prepared **Octobe
 |---|---|
 | [Visual creative direction](decks/00-Creative-Direction.pdf) | The proposed identity and a concise visual story |
 | [Owner / Luzzatto deck](decks/01-Owner-and-Venue.pdf), [editable PowerPoint](decks/01-Owner-and-Venue.pptx) | A designed conditional pitch and bounded next ask |
+| [November owner-pitch review](../07-Owner-Pitch-Review-2026-11-19.md) | Proposed owner terms, site-walk agenda and image sources for the local November decks |
 | [Creative strategy](brand/01-Creative-Strategy.md) | Twelve territories, recommended idea, spatial story and six signature briefs |
 | [Twenty creative experiments](brand/04-Experimental-Concepts.md) | Bolder optional ideas, including the building as collector, a collector's room and an intercity room exchange |
 | [Full brand book](brand/02-Brand-Book.md) | Purpose, positioning, architecture, voice, visual system, imagery, service and governance |
@@ -32,7 +33,7 @@ Comprehensive working creative, business and execution package prepared **Octobe
 - **Art/program partners:** [Denver / Front Range](partners/Denver/README.md), [North America](partners/North-America/README.md), [worldwide](partners/Worldwide/README.md). **24 candidates in each folder, 72 total**. The project has contacted none of these research candidates. [Banksy/headliner strategy](partners/BANKSY-AND-HEADLINER-STRATEGY.md) separates official artist involvement from independent loans/exhibitions.
 - **Programming:** week narrative, six signature commission briefs, show runbook, 106 scheduled blocks/sessions and a separate 480-departure guided-service inventory. All capacities are hypotheses.
 - **Operations:** staged team/hiring, venue/access/approval path, gates/calendar, commercial/rights drafting aids, twelve blank schemas, risk/crisis, restoration/settlement/measurement and continuation.
-- **Presentations:** [seven audience-specific pitch decks plus brand deck](decks/README.md), **101 designed slides**, each in editable PPTX, fixed-layout PDF and Markdown.
+- **Presentations:** [seven audience-specific pitch decks plus brand deck](decks/README.md), **101 designed slides in the original series**, each in editable PPTX, fixed-layout PDF and Markdown.
 - **Evidence/control:** [source register](RESEARCH.md), [decisions](DECISIONS.md), [document register](DOCUMENT-REGISTER.md), [handoff](SESSION_STATE.md), reproducible JSON/CSV and build tools.
 
 ## The proposed financial shape
@@ -47,7 +48,7 @@ Comprehensive working creative, business and execution package prepared **Octobe
 | Cash sponsorship target, including any credited seed | $1,250,000 |
 | Modeled peak preopening bridge sensitivity | $530,000 |
 
-[Finance and cash details](business/03-Finance-and-Funding.md) explain why seller sales are not organizer cash. The main proposal assumes zero organizer art commission. The project has no demand evidence for optional gallery services or paid programs. Public grants are $0 in the base plan. The venue 10–20% basis remains a discussion hypothesis. The proposal promises no owner payout.
+[Finance and cash details](business/03-Finance-and-Funding.md) explain why seller sales are not organizer cash. The main proposal assumes zero organizer art commission. The project has no demand evidence for optional gallery services or paid programs. Public grants are $0 in the base plan. The October model illustrates 10–20% of distributable event profit. The November owner pitch proposes a separately funded percentage of completed fair sales, with the rate open. See the [November owner-pitch review](../07-Owner-Pitch-Review-2026-11-19.md). The proposal promises no owner payout.
 
 The model shows a cash gap before its July peak. Secure financing or reschedule work before that first gap. A $75,000 discovery commitment does not finance the whole event. The smaller alternative currently loses money. Revise its costs and revenue assumptions before selecting it.
 
