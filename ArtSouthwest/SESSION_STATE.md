@@ -1,5 +1,9 @@
 # ArtSouthwest handoff
 
+## December 4 artist invitation wording
+
+The live artist invitation and the private Mailchimp source copy say “collectors and tourists.” Intake commit [`ebd7a22`](https://github.com/Suede0619/asw_artist_webform/commit/ebd7a22) passed the hosted build check. The revised wording was verified in the live invitation bundle. The Mailchimp campaign itself still needs the matching edit before sending.
+
 ## December 4 paired MVP2 staging branches
 
 Catalog [PR #1](https://github.com/Suede0619/sw-arts-website/pull/1) merged saved Taos itineraries into `mvp2/editorial-calendar` at `0bc96c4`. The intake staging branch includes the exact live Gmail release `9968984` and pins catalog `0bc96c4` at intake `5504268`. Both production `main` branches retain the existing live pair of catalog `dd7e0ac` and intake `9968984`.
