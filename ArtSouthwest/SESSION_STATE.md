@@ -2,6 +2,8 @@
 
 ## December 4 artist invitation wording
 
+The live landing page now says “Alongside the artwork, collectors and tourists will discover galleries” in [intake commit `47c5422`](https://github.com/Suede0619/asw_artist_webform/commit/47c5422). The hosted build check passed and the deployed wording was verified. This follow-up applies to the website copy.
+
 The live artist invitation and the private Mailchimp source copy say “collectors and tourists.” Intake commit [`ebd7a22`](https://github.com/Suede0619/asw_artist_webform/commit/ebd7a22) passed the hosted build check. The revised wording was verified in the live invitation bundle. The Mailchimp campaign itself still needs the matching edit before sending.
 
 ## December 4 paired MVP2 staging branches
