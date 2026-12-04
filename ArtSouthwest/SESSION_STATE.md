@@ -1,5 +1,46 @@
 # ArtSouthwest handoff
 
+## December 4 paired MVP2 staging branches
+
+Catalog [PR #1](https://github.com/Suede0619/sw-arts-website/pull/1) merged saved Taos itineraries into `mvp2/editorial-calendar` at `0bc96c4`. The intake staging branch includes the exact live Gmail release `9968984` and pins catalog `0bc96c4` at intake `5504268`. Both production `main` branches retain the existing live pair of catalog `dd7e0ac` and intake `9968984`.
+
+The exact catalog pin built from GitHub. The intake build, 15 automated tests and two browser tests passed. Rehearsed migrations twice on disposable Postgres and verified the two calendar routes, weekly archive, saved planner, artist intake, curator sign-in, and separation of public and staff routes. Newsletter and payment functions stayed off during that rehearsal. Venue media access and real provider delivery were outside the local staging check.
+
+Next build round: rehearse hosted staging with private test storage and event records for both cities, then release the public calendar independently of real newsletter sending and sponsorship. The first permissioned artist profile can be published through the existing live curator flow. After catalog and editorial gates, connect saved art and itineraries to accounts and extend artist onboarding into Artist Studio.
+
+## December 4 saved Taos itineraries
+
+Planner work proceeded while Gmail setup was pending. [Catalog commit `484947b`](https://github.com/Suede0619/sw-arts-website/commit/484947b) lets visitors name, reopen, and remove generated itineraries from the current browser. Saved routes show the original visit date and ask visitors to refresh hours and access before relying on them. Free-form preferences are excluded from the saved request. Account sync remains a later step.
+
+The 80-listing build and ten browser tests passed, including save after swap, reopen after reload, and persistent removal at phone width. Intake integration commit `b6bd643` pins the new catalog and its packager fetched and built that exact SHA without production media credentials. Both candidates remain separate from production.
+
+## December 4 curator email and launch checklist
+
+Artist intake now queues a curator alert per submitted revision. Staff sign-in opens the exact submission from the email. Approve publishes cleared material, while reject returns the submission for corrections. Automated tests verified first submission, deduplication, resubmission, credentials, private access and publication with fictional records. Eight API/unit tests, the production build and both browser journeys passed. [Next steps](NEXT-STEPS.md) is the short project view. The original detailed checklist moved to [OPERATIONS-CHECKLIST.md](OPERATIONS-CHECKLIST.md).
+
+The Gmail SMTP settings are saved and Gmail accepted one internal test message to the curator inbox. No artist submission or invitation was created for that test. Intake PR #1 merged as `9968984`, and the hosted build check on `main` passed. The operator started the Render release with `MAIL_DISABLED=1`. Render returned HTTP 403 on the environment write check, so production mail activation requires a dashboard edit after the release is live. See [the activation steps](ACCESS-NEEDED.md#c-turn-on-production-mail-after-the-curator-release-is-live).
+
+Render confirmed `9968984` live. All three domain health checks returned 200, the curator bundle included the new review actions, and an unauthenticated staff review request returned 401. The subsequent mail-enabled Render deployment is live on the same code. A fictional production submission produced a `curator_review` alert and an artist receipt, both marked `sent` after SMTP acceptance. Verified authenticated access to the exact submission, unauthenticated access returning 401, and unpublished media returning 404. The test submissions, queue rows and private assets were removed. No artwork was published and no invitations were sent.
+
+Source is on [intake PR #1](https://github.com/Suede0619/asw_artist_webform/pull/1), commit `f2e285d`. The [MVP2 integration branch](https://github.com/Suede0619/asw_artist_webform/tree/integration/mvp2-curator-review) at `b775c4a` resolves the catalog pin conflict to catalog `9d6d6b9`. The paired candidate passed 15 automated tests, both browser journeys, the intake build and the 80-listing catalog build. The checkout under `private/worktrees/mvp2-intake` is on the integration branch. Production remains on its prior pair until hosting and delivery can be verified.
+
+## December 4 production checklist
+
+[OPERATIONS-CHECKLIST.md](OPERATIONS-CHECKLIST.md) holds the first-session checklist, copy-ready builder brief, owner tracker, six production rounds, and acceptance evidence. Use it to coordinate the next staging rehearsal and first cleared artist publication. The earlier branch review below remains the code baseline, and the latest meeting summary still needs a readable export.
+
+## December 4 production rounds and branch review
+
+The [production rounds](website-spec/11-MVP-RELEASE-ROADMAP.md#production-rounds--december-4-2026) prioritize staging MVP2, publishing permissioned art, adding accounts and seller tools, and then piloting Stripe art purchases. The [UX specification](website-spec/13-ACCOUNT-STUDIO-AND-CHECKOUT-FLOWS.md) covers guest saves, sign-in, saved art walks, intake claims, artist studio, seller payouts and checkout. The roadmap carries forward earlier sourced meeting findings. The latest meeting summary is pending access.
+
+| Repository | Production `main` | `mvp2/editorial-calendar` |
+|---|---|---|
+| `Suede0619/sw-arts-website` | `dd7e0ac` has the two-city catalog, approved feed, browser-local saves, Taos planner and verified venue contact fixes. The Pages prototype is a design reference. | `9d6d6b9`, five commits ahead and zero behind. Adds public calendar and event details, weekly roundup/archive, and contributor and sponsor form styling. Includes `dd7e0ac`. |
+| `Suede0619/asw_artist_webform` | `ce2667f` packages `dd7e0ac` and serves catalog, intake, staff review, approved feed and private uploads through the Render service. | `bc4d0c9`, six commits ahead and one behind. Adds moderation, source discovery, migrations, Mailchimp issue delivery and reconciliation, and Stripe sponsorship checkout and reconciliation. Pins `9d6d6b9`. |
+
+Keep both `main` branches as the current release baseline until the matched staging rehearsal passes. A read-only three-way comparison found one conflict in intake `catalog-release.txt`. It is a conflict between catalog pins rather than a missing venue fix in the MVP2 catalog. Integrate current intake `main` into the staging candidate, use the exact tested MVP2 catalog SHA and rehearse with separate Render configuration, Neon data and private test storage. Keep jobs, sending and payments off for the first check. Exercise the paired build, migrations, rollback, editor approval and at least one internal unsponsored Mailchimp issue. Run sponsorship in Stripe test mode on its own track. After acceptance, merge the catalog first, then pin its exact merged SHA in the intake build, verify the resulting pair and release calendar, send and sponsorship independently. Preserve the prior known pair and database compatibility for rollback.
+
+GitHub branch comparisons and local refs agreed. All four code worktrees were clean at review. Catalog static checks passed on both branches. Changed editorial modules passed syntax checks. Twelve new local references resolved, and whitespace and private Git exclusion checks passed. Live availability and current catalog counts could not be confirmed independently in this session. The November 26 audit below is the last local runtime verification record. The update is a local plan in the documentation checkout, with no commits or deployments. [Catalog comparison](https://github.com/Suede0619/sw-arts-website/compare/main...mvp2/editorial-calendar), [intake comparison](https://github.com/Suede0619/asw_artist_webform/compare/main...mvp2/editorial-calendar)
+
 ## November 26 MVP1 and MVP2 release audit
 
 | Area | Result |

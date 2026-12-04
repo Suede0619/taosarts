@@ -2,7 +2,7 @@
 
 The [artist invitation and intake scope](12-ARTIST-INVITATION-AND-INTAKE.md) defines the MVP1 campaign, two conversion steps, callback path, image checks and database-to-catalog workflow.
 
-The [MVP release roadmap](11-MVP-RELEASE-ROADMAP.md) sets the current feature order from the two-city catalog and day planner through editorial, visit planning, service, commerce and regional expansion.
+The [production rounds](11-MVP-RELEASE-ROADMAP.md#production-rounds--december-4-2026) set the current build order. The [account, studio and checkout design](13-ACCOUNT-STUDIO-AND-CHECKOUT-FLOWS.md) defines visitor and artist flows and the commerce release checks.
 
 The [November 21 findings](../research/07-Calendar-Editorial-and-Artist-Intake-2026-11-21.md) add an exhibition calendar, a short weekly roundup and group-friendly studio visit details for review. The [MVP1 scope](10-MVP1-WEBSITE-SCOPE.md) sets the sequence.
 

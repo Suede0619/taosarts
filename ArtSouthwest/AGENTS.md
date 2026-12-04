@@ -76,6 +76,8 @@ For documentation-only changes, check relative links, factual consistency, and `
 
 ## Continuing work
 
+For any task the project lead needs to perform, give numbered, click-by-click instructions with direct links to the correct dashboard and official help. Include exact field names, safe handling for credentials, what success looks like, and when to stop and report a blocker. Keep the overview short and the steps in the relevant access or handoff file.
+
 The newest website work is in [website-spec/](website-spec/README.md). Read its [AGENTS.md](website-spec/AGENTS.md) before continuing. Use the approved prototype’s design for the production catalog and keep the GitHub Pages preview available for comparison. Build the Taos and Santa Fe catalog against the intake service’s approved feed while editorial clears the artists and place media. The [artist invitation and intake scope](website-spec/12-ARTIST-INVITATION-AND-INTAKE.md) sets a 20% commission on completed artwork sales through ArtSouthwest. Seller terms and production checkout require separate review. Festival economics remain separate. Keep demo assistance and checkout clearly labeled in the prototype.
 
 Use the [database-driven arts sitemap](website-spec/09-DATABASE-DRIVEN-ARTS-SITEMAP.md) as a review proposal. European Cellars is a useful reference for linked catalog records, filters, and producer/item pages, not a source to copy. Use the [two-city MVP1 scope](website-spec/10-MVP1-WEBSITE-SCOPE.md) for current geography. Explore created and guided tours as a proposed service distinct from third-party listings. Represent Native and Indigenous arts only with accurate self-identification, consent, and community guidance. The sitemap authorizes no production or partnership.

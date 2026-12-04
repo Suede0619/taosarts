@@ -1,10 +1,12 @@
 # ArtSouthwest: shows, platform and website
 
+Start with [what’s next](NEXT-STEPS.md). The [operations checklist](OPERATIONS-CHECKLIST.md) holds the working details and release checks, and [access needed](ACCESS-NEEDED.md) lists the account actions for the project lead.
+
 The [artist invitation and intake brief](website-spec/12-ARTIST-INVITATION-AND-INTAKE.md) defines the Taos campaign, participation form and catalog publishing workflow. The [artist webform](https://github.com/Suede0619/asw_artist_webform) implements artist intake as a separate service.
 
 The [public catalog](https://artsouthwest.com/), [artist submission form](https://artist.artsouthwest.com/?campaign=taos-artists) and [curator desk](https://curator.artsouthwest.com/) use the same Neon-backed publishing workflow. The curator desk requires staff sign-in.
 
-The [MVP release roadmap](website-spec/11-MVP-RELEASE-ROADMAP.md) starts with 10 entries per catalog category in each of Taos and Santa Fe and an interactive Taos day planner. It assigns later features to staged releases.
+The [production rounds](website-spec/11-MVP-RELEASE-ROADMAP.md#production-rounds--december-4-2026) sequence catalog readiness, the calendar, accounts, artist tools, checkout and expansion. See the [branch review](SESSION_STATE.md#december-4-production-rounds-and-branch-review) and [account, studio and checkout design](website-spec/13-ACCOUNT-STUDIO-AND-CHECKOUT-FLOWS.md).
 
 The [release audit](SESSION_STATE.md#november-26-mvp1-and-mvp2-release-audit) records the verified venue counts, artist publishing status, live planner mode and MVP2 staging requirements.
 
@@ -29,6 +31,8 @@ The [November 18–19 meeting synthesis](research/06-Platform-Scoping-2026-11-19
 | [research/](research/04-Source-Register-and-Open-Questions.md) | Taos arts history, event comparisons, partnerships, source register and open questions. |
 | [website-spec/](website-spec/README.md) | Website scope, design, commerce, candidate data and prototype review. |
 | `ArtSouthwest-website/` | Local website source checkout. Independent Git repository, ignored by ART. [Source on GitHub](https://github.com/Suede0619/sw-arts-website). |
+| `artist_webform/` | Independent checkout for artist intake, curator desk, uploads, the public feed and the Render service. [Source on GitHub](https://github.com/Suede0619/asw_artist_webform). |
+| `ArtistsInvitational/` | Local invitation material and exports. |
 | [data/](data/README.md), [tools/financial_model.py](tools/financial_model.py) | Public research tables, legacy festival model inputs/outputs and model generator. |
 | [templates/](templates/Weekly-Scorecard.md) | Reusable intake, partnership, seller, buyer and reporting forms. |
 | Shared [TEAM/](../TEAM/README.md) | Internal member folders and central operations across ArtSouthwest and Denver. The [operating method](../TEAM/OPERATING-METHOD.md) describes the shared records. |
