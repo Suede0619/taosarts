@@ -1,5 +1,15 @@
 # ArtSouthwest handoff
 
+## December 6 mobile planner and collection preview
+
+The paired `mvp2/editorial-calendar` branches now include the mobile visit experience at `/plan` and `/saved` behind `MOBILE_VISIT_ENABLED`. The catalog builds the Now and Art decks from the approved catalog and editorial feed. The Taos planner uses the existing published-hours route engine with a location or landmark, a numbered map, a timeline and next-day moves. The concierge accepts typed refinements and browser dictation. The static demo uses fictional data and example route times. The previous routes are available with `?classic=1` when the mobile preview is on.
+
+Visitor accounts use ArtSouthwest email-code sign-in through Neon Auth. Account state holds saved cards and itineraries. Collection photos use the existing private media infrastructure, with owner and visibility checks. Test offers use Stripe, Square or PayPal sandbox links and a two-party confirmation. Artist Studio creates private drafts with photos, galleries and editable works. Public artist listings use the existing intake review, and public studio inquiries use the artist’s approved contact link.
+
+The exact pair is [catalog `9d4fae9`](https://github.com/Suede0619/sw-arts-website/commit/9d4fae9bb1f223646ea81a7fadfc3b289af83274) and [intake `51cc04d`](https://github.com/Suede0619/asw_artist_webform/commit/51cc04d84c3d4147188690baa83cad31ce95d729). The catalog passed 15 browser tests and the intake passed 18 automated tests plus two intake browser journeys. The local packaged rehearsal fetched the exact GitHub catalog SHA, applied four Postgres migrations twice and exercised guest planning and saved routes, both city calendars, the weekly archive and curator sign-in. The standalone demo ran at 320 pixels under a project subdirectory without API calls.
+
+The public site still serves MVP1. The available Render service and Neon branch are production resources. Hosted email-code delivery, private Object Storage, physical-device speech and provider checkout need an isolated rehearsal. Local account tests used fixture identities. No production migration or payment was made. [Mobile staging instructions](https://github.com/Suede0619/asw_artist_webform/blob/51cc04d84c3d4147188690baa83cad31ce95d729/MOBILE-VISIT.md)
+
 ## December 6 gallery images and daily spotlights
 
 The Taos and Santa Fe gallery indexes now choose one featured gallery per city each day at midnight Mountain Time. The initial HTML contains the selected gallery and its image, so the browser does not swap the spotlight after load. Thumbnails reuse each listing’s detail image when one is available. The Owings listing shows Jozef Bakos’s *Santa Fe Adobe*, with a caption and source credit. The gallery originally published the reproduction. [Wikimedia Commons file record](https://commons.wikimedia.org/wiki/File:Santa_Fe_Adobe_by_Jozef_Bakos_(ca._1919).jpg)
