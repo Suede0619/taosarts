@@ -1,5 +1,67 @@
 # ArtSouthwest handoff
 
+## December 6 gallery images and daily spotlights
+
+The Taos and Santa Fe gallery indexes now choose one featured gallery per city each day at midnight Mountain Time. The initial HTML contains the selected gallery and its image, so the browser does not swap the spotlight after load. Thumbnails reuse each listing’s detail image when one is available. The Owings listing shows Jozef Bakos’s *Santa Fe Adobe*, with a caption and source credit. The gallery originally published the reproduction. [Wikimedia Commons file record](https://commons.wikimedia.org/wiki/File:Santa_Fe_Adobe_by_Jozef_Bakos_(ca._1919).jpg)
+
+The private review covers all 31 galleries and includes 30 image selections. Three are existing licensed exteriors. The 27 proposed source images, including The Owings Gallery interior, await publication permission. HOUSE of FIRE needs a full-size storefront or interior photo for its Kit Carson Road location.
+
+[Catalog `bbb73d4`](https://github.com/Suede0619/sw-arts-website/commit/bbb73d4bcef9cd1d44a6dd34cc46006034af302a) and [intake `9a8e5e4`](https://github.com/Suede0619/asw_artist_webform/commit/9a8e5e413418da6ce3af7252106f8be02083833b) are live on [Render](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dcanhaqvcj2c73ailtg0). The hosted build and 11 catalog browser tests passed. Chrome verified both gallery indexes and all 31 live detail pages at widths of 320 and 1,440 pixels with JavaScript disabled. The live Owings image matched its fingerprint. The public catalog, artist form and curator desk all responded.
+
+The paired editorial branches include the same gallery update at [catalog `da106ea`](https://github.com/Suede0619/sw-arts-website/commit/da106eadb31de232e4860f7f3128259e68a6a5f5) and [intake `491d17e`](https://github.com/Suede0619/asw_artist_webform/commit/491d17eec5c489049a278a5035271f787033078f). The intake pin built directly from GitHub. The catalog passed 12 browser tests and intake passed 15 automated tests.
+
+## December 6 calendar and newsletter branch merge
+
+Both `mvp2/editorial-calendar` branches include the latest production changes. [Catalog merge `e3aaaa7`](https://github.com/Suede0619/sw-arts-website/commit/e3aaaa73e85b854b36490616e05792d9ee8a464e) combines the calendar, weekly roundup and saved Taos itineraries with the 110-listing catalog, venue links and photo credits. [Intake merge `f5605c5`](https://github.com/Suede0619/asw_artist_webform/commit/f5605c55f16d52a17d67374a8c674b55f25b77d0) includes the live artist invitation wording and pins the exact merged catalog SHA.
+
+Both builds passed, along with ten catalog browser tests, 15 intake and editorial tests, and two intake browser tests. The exact GitHub catalog pin built through the intake packager. A disposable Postgres database ran all three migrations twice. The packaged app served both city calendars, event detail pages, the weekly archive and signup link, the event submission form and photo credits at phone and desktop widths. Local checks also covered artist intake, curator sign-in and separation of staff and public routes.
+
+At the time of this rehearsal, production served catalog `ca490c2` and intake `6fd9046`. The rehearsal used fictional records with sending and payments off. It verified Object Storage photo references locally. Hosted staging with isolated media and data remains the next production gate. See the [operations checklist](OPERATIONS-CHECKLIST.md#round-1-finish-the-catalog-and-stage-mvp2).
+
+## December 5 photo credit overlays
+
+Catalog [`ca490c2`](https://github.com/Suede0619/sw-arts-website/commit/ca490c2) removes the attribution overlays from venue photos. The catalog footer links to [Photo credits](https://artsouthwest.com/photo-credits), which lists each photograph’s venue, creator, source, and license. The photo files and listing links remain the same. The focused Chrome check covered all seven credited photos, the footer link, and the credits layout on phones and desktop.
+
+Intake [`6fd9046`](https://github.com/Suede0619/asw_artist_webform/commit/6fd9046) pins the catalog revision. All nine Playwright regression tests and the [hosted build](https://github.com/Suede0619/asw_artist_webform/actions/runs/47534653323) passed. [Render](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dca2j3mk1f9s738iafg0) serves the release. Chrome verified the seven photos and their category pages, the footer link, and the credits page live.
+
+## December 5 venue photographs and external links
+
+Catalog [`f748248`](https://github.com/Suede0619/sw-arts-website/commit/f748248) completes photo coverage for all 79 restaurant, lodging, and experience listings. Each category card and detail page uses the same venue photo. The update adds 13 restaurant photos and refreshes five experience photos. The private manifest records the original source pages, image URLs, credits, and fingerprints. All 18 display files were read back from Object Storage and matched the manifest.
+
+Venue website buttons and planner official-site links open in a new tab. The catalog build checks for a photograph on every food, lodging, and experience record. The static checks, nine browser regression tests, and a targeted browser check of all six category pages and 79 detail pages passed. The targeted check also confirmed separate-tab navigation and phone and desktop layout.
+
+Intake [`12411e8`](https://github.com/Suede0619/asw_artist_webform/commit/12411e8) pins that catalog revision. The [hosted build](https://github.com/Suede0619/asw_artist_webform/actions/runs/47534192815) passed and [Render](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dca2gsou01pc73bnsjh0) reported the revision live. The catalog, artist invitation, and curator desk returned HTTP 200.
+
+The live browser check matched and decoded the photos on all six category pages and 79 detail pages. The served files matched their fingerprints. The check covered all 79 external venue links, a real new-tab click, the planner’s official-site link, and layouts at 320, 390 and 1,440 pixels.
+
+## December 5 Taos and Santa Fe venue catalog
+
+Catalog [`1bdf180`](https://github.com/Suede0619/sw-arts-website/commit/1bdf180) adds 30 listings for a total of 110. Taos and Santa Fe each have 16 experiences, 10 stays, and a researched gallery and restaurant catalog. The Taos lists place all 29 supplied recommendations first across galleries, restaurants and experiences. The Santa Fe lists place all 24 supplied recommendations first across galleries and restaurants. The existing Santa Fe experience and stay order carries through. All eight categories use the same detail page with two paragraphs, a visitor location, a phone or email link at 14 pixels and a source link.
+
+The Stakeout appears as a restaurant because its current site offers public weekend dinner. The Santa Fe restaurant referred to as Joseph’s Table appears as Joseph’s Culinary Pub. The requested D.H. Lawrence stop is the UNM-managed D.H. Lawrence Ranch. Separate Parsons records identify the Bent Street historic gallery and the Kit Carson Road contemporary gallery.
+
+The release adds six openly licensed Taos experience photos and three openly licensed Santa Fe gallery exteriors. Their captions link the creator and license. Forty-one restaurant and gallery listings still await a venue photo with confirmed reuse permission. The local photo review archive records candidate sources and licensing evidence.
+
+The catalog build, static checks and nine Playwright tests passed. Chrome checked the order of all five priority lists, eight category pages and 110 detail pages, including representative layouts at 320, 390 and 1,440 pixels. Intake [`61b4110`](https://github.com/Suede0619/asw_artist_webform/commit/61b4110) pins the exact catalog revision. The [hosted build](https://github.com/Suede0619/asw_artist_webform/actions/runs/47504804929) passed, and [Render](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dc9tl497lnhs739o7tdg) reported the release live. The catalog, artist invitation and curator desk responded over HTTPS. A live Chrome check verified all 110 detail pages, eight category pages, five priority sequences and the mobile layout. All 60 existing images responded, and the nine new files matched the catalog fingerprints.
+
+## December 4 Taos venue contact details
+
+The current contact text is 14 px in catalog [`5ec86bc`](https://github.com/Suede0619/sw-arts-website/commit/5ec86bc), pinned by intake [`1c352a6`](https://github.com/Suede0619/asw_artist_webform/commit/1c352a6). The hosted build passed and the 14 px stylesheet was verified on the live Love Apple detail page.
+
+The contact text is set to 15 px in catalog [`d87c2c4`](https://github.com/Suede0619/sw-arts-website/commit/d87c2c4), pinned by intake [`e2eeb0e`](https://github.com/Suede0619/asw_artist_webform/commit/e2eeb0e). The font-size override applies only to contact paragraphs and their links. The catalog and hosted build checks passed, and the stylesheet was verified live on The Love Apple detail page.
+
+The contact layout was simplified in catalog [`7928b43`](https://github.com/Suede0619/sw-arts-website/commit/7928b43), pinned by intake [`2574728`](https://github.com/Suede0619/asw_artist_webform/commit/2574728). It uses the same paragraph style as the description, with address and phone or email on separate lines. Divider rules, bold labels and generic address and phone labels were removed. Local checks covered all 30 pages, with computed text style and wrapping checks at 320 and 1440 pixels. The hosted build passed and the simplified layout was verified live on all 30 detail pages.
+
+Catalog [`42e334b`](https://github.com/Suede0619/sw-arts-website/commit/42e334b) adds visitor locations and verified contact methods to the 30 Taos experience, food and lodging detail pages. The styled contact block sits after the two description paragraphs and before the existing official-site button. Of the 30 entries, 29 have tap-to-call links. Corner Office publishes a contact email, which appears in its place. Trailhead and check-in locations and shared contact numbers have specific labels. Source URLs are stored with the contact records in the catalog dataset.
+
+The production build and all 80 local detail routes passed. Representative desktop and 320-pixel mobile layouts passed after checking the contact block order and text wrapping. The intake pin [`a3e552a`](https://github.com/Suede0619/asw_artist_webform/commit/a3e552a) passed the hosted build check and packages this exact catalog revision.
+
+Render reported `a3e552a` live. A fresh check verified the address and contact action on all 30 affected public detail pages, above the official-site button. Bring both production commits into the paired MVP2 staging branches before promoting editorial.
+
+## December 4 agent instructions refresh
+
+Updated the project, website specification, catalog and intake agent files to reflect the live Render and curator email setup, the paired MVP2 rehearsal, the current invitation and commission wording, and the project lead’s preference for detailed linked instructions when account access is needed. This update is documentation only.
+
 ## December 4 artist invitation wording
 
 The live landing page now says “Alongside the artwork, collectors and tourists will discover galleries” in [intake commit `47c5422`](https://github.com/Suede0619/asw_artist_webform/commit/47c5422). The hosted build check passed and the deployed wording was verified. This follow-up applies to the website copy.

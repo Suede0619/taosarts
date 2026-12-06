@@ -1,5 +1,9 @@
 # Arts workspace handoff
 
+## December 6 folder-level agent guidance
+
+The ART instructions now identify the initial research baseline and the boundary with the parent Taos repository. ART remains the entry point for ArtSouthwest, Denver, and TEAM when opened directly. The existing workflow and website agent files retain their project-specific guidance.
+
 ## November 23 ArtSouthwest rename
 
 The public project documents live in [ArtSouthwest](ArtSouthwest/README.md). The catalog and artist intake keep their independent GitHub repositories. See the [ArtSouthwest handoff](ArtSouthwest/SESSION_STATE.md#november-23-naming-update) for the checkout paths and preview status.

@@ -4,7 +4,7 @@ The [artist intake service](https://github.com/Suede0619/asw_artist_webform) has
 
 Use the [MVP1 scope](10-MVP1-WEBSITE-SCOPE.md) for the Taos and Santa Fe catalog, first Taos itinerary and editorial preview priorities. Read the October history below in its original context.
 
-**Current stage:** The project lead approved the prototype design and authorized building the production catalog. The website repository holds the existing preview and a separate build for the Taos and Santa Fe catalog. Use the release handoff for the current review, hosting and commerce gates. Project day one is November 1, 2026.
+**Current stage:** The Taos and Santa Fe catalog, artist intake and curator email workflow are live. MVP2 editorial and saved itineraries are on the paired staging branches. Use [the release handoff](../SESSION_STATE.md) for current revisions and the [production rounds](11-MVP-RELEASE-ROADMAP.md) for priorities. Project day one is November 1, 2026.
 
 Use the approved prototype’s varied page layouts for the live catalog. Keep the header, footer and major sections in a shared 1600px maximum-width container. Render the first page of each catalog view on the server. Verify on a wide desktop and a narrow phone and confirm that the browser can display catalog content from the initial HTML.
 
@@ -12,19 +12,21 @@ Use the approved prototype’s varied page layouts for the live catalog. Keep th
 
 The early ArtSouthwest work proposed a Taos-first digital art and destination service, with research into artists, works, galleries, experiences, food and lodging. The October 24 website specification organized the work into review gates: specification, design review, prototype, prototype review, then production. The design prototype was built and published separately in `Suede0619/sw-arts-website`; GitHub Pages is a preview, not the final commercial host.
 
-The earlier website proposal assumed zero commission on direct artist sales. That rule applies to the website, not Denver's separately costed event proposal. The October 25 buyer-led service pivot explores requests, curated briefs and seller-confirmed next steps. It is a proposal and has not changed the prototype, model, pricing or production authority.
+The earlier zero-commission website proposal is historical. The current invitation discloses 20% on completed artwork sales through ArtSouthwest. Denver has separate event economics. The October 25 buyer-led service pivot explores requests, curated briefs and seller-confirmed next steps. It is a proposal and has not changed the prototype, model, pricing or production authority.
 
-No live checkout, seller account, booking flow, catalog partnership or commercial hosting decision is approved by this history. Follow the handoff for the latest runtime verification and open decisions.
+No live checkout, seller account, booking flow, or catalog partnership is approved by this history. Follow the handoff for the latest runtime verification and open decisions.
 
 Maintain the reviewed design while building the production website. Live payment and booking flows require seller terms and separate operational setup. Domain registration and spending require their own authority. Keep all public prose, role assignments, data and prototype copy anonymous under the publication standard in the parent AGENTS.md. The business association in the HOUSE of FIRE listing is the sole participant-name exception.
 
 Use ArtSouthwest as the project name. The regional taxonomy remains a future expansion proposal. The Atomic design-system choice is a recommendation awaiting the user's decision.
 
-Hosting requirement: keep prototype and final source in `https://github.com/Suede0619/sw-arts-website`, with the prototype on GitHub Pages at `https://suede0619.github.io/sw-arts-website/`. Do not deploy to Sites. Pages prohibits ecommerce business hosting. Resolve a compatible GitHub-connected commercial host before production. The prototype's documentation explains the constraint. Keep all secret keys and private operations out of static frontend files.
+Hosting requirement: keep prototype and final source in `https://github.com/Suede0619/sw-arts-website`, with the prototype on GitHub Pages at `https://suede0619.github.io/sw-arts-website/`. Do not deploy to Sites. Pages prohibits ecommerce business hosting. Use the existing Render service that packages the catalog revision pinned by the intake repository. Keep all secret keys and private operations out of static frontend files.
 
 Read README.md and 01-WEBSITE-SPEC.md first. The content research supports sourcing and recruitment. The project has no approved catalog. Listing a candidate creates no artist, gallery, experience, restaurant or lodging partnership. Distinguish actual source facts from proposals, estimates, sold work, unknowns, and seller-confirmed available inventory.
 
-Use the [database-driven arts sitemap](09-DATABASE-DRIVEN-ARTS-SITEMAP.md) as a proposal for connected catalog records and discovery. European Cellars is a useful information-architecture reference for faceted catalogs, producer profiles, and detail pages. Do not copy its words, images, design assets, or code. Keep the current brand and design decisions open, and preserve Taos-only v1 scope. Evaluate artist/community-guided Indigenous arts coverage with consent and self-identification. Tours created and guided by the project are a service direction to evaluate, not an approved offer or booking integration.
+Use the [database-driven arts sitemap](09-DATABASE-DRIVEN-ARTS-SITEMAP.md) as a proposal for connected catalog records and discovery. European Cellars is a useful information-architecture reference for faceted catalogs, producer profiles, and detail pages. Do not copy its words, images, design assets, or code. Use the approved ArtSouthwest design and the current two-city scope. Evaluate artist/community-guided Indigenous arts coverage with consent and self-identification. Tours created and guided by the project are a service direction to evaluate, not an approved offer or booking integration.
+
+Use the [account and checkout flow specification](13-ACCOUNT-STUDIO-AND-CHECKOUT-FLOWS.md) for the next account, saved art, saved itinerary and Artist Studio work. The current staged itinerary saves are browser-local. Review can be tested separately from live payments.
 
 The [current artist intake brief](12-ARTIST-INVITATION-AND-INTAKE.md) sets **20% commission on completed artwork sales through the platform**. Record the disclosure in intake and agree seller terms, fees and payouts before checkout. The festival model is separate.
 

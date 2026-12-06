@@ -20,11 +20,13 @@ Read [SESSION_STATE.md](SESSION_STATE.md), [WRITING-GUIDE.md](WRITING-GUIDE.md) 
 | October 25 | Work was organized into separate Denver and SouthwestArts folders. Shared team records moved to TEAM. Southwest Arts added buyer-led service and audience/pitch exploration. | Continue each workflow from its own handoff. The website source remains an independent repository. The service pivot is for review, not an adopted business or production change. |
 | November 23 | The Taos project adopted the name ArtSouthwest. | Use `ArtSouthwest/` for its plans and website work. |
 
+The initial Taos research and planning package was published on `main` in [`f74b047`](https://github.com/Suede0619/taosarts/commit/f74b047). It includes meeting synthesis, sourced history and financial tables, sixteen event comparisons, a proposed business plan, a roadmap, sales and operations plans, templates, and a reproducible financial model. Use the handoff to build on that work.
+
 This chronology explains how current scope developed. The dated [workspace handoff](SESSION_STATE.md) and each workflow handoff hold detailed deliverables, validation, open questions and corrections. Newer decisions supersede older proposals only where the documents say so.
 
 ## Repository boundaries
 
-The repository root is `ART/`, origin `https://github.com/Suede0619/taosarts.git`, branch `main`. The surrounding TAOS workspace is a separate repository with unrelated work. Check working directory, Git root, remotes, status and staged paths before Git mutations. Stage only intended public files. Existing public commit/push authorization persists. It does not include private records or unrelated parent-workspace changes.
+The repository root is `ART/`, origin `https://github.com/Suede0619/taosarts.git`, branch `main`. The surrounding TAOS workspace, `Suede0619/taos`, is a separate repository with unrelated personal work. Keep ART independent of that repository and its staging area. Check working directory, Git root, remotes, status and staged paths before Git mutations. Stage only intended public files. Existing public commit/push authorization persists. It does not include private records or unrelated parent-workspace changes.
 
 `ArtSouthwest/ArtSouthwest-website/` is the ignored, independent `Suede0619/sw-arts-website` repository. Its own AGENTS.md governs catalog changes. The artist intake uses the independent `Suede0619/asw_artist_webform` checkout at `ArtSouthwest/artist_webform/`. Preserve both Git histories and origins. Keep both checkouts separate from the ART document repository.
 
