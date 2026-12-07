@@ -4,7 +4,7 @@ The [artist intake service](https://github.com/Suede0619/asw_artist_webform) has
 
 Use the [MVP1 scope](10-MVP1-WEBSITE-SCOPE.md) for the Taos and Santa Fe catalog, first Taos itinerary and editorial preview priorities. Read the October history below in its original context.
 
-**Current stage:** The Taos and Santa Fe catalog, artist intake and curator email workflow are live. MVP2 editorial and saved itineraries are on the paired staging branches. Use [the release handoff](../SESSION_STATE.md) for current revisions and the [production rounds](11-MVP-RELEASE-ROADMAP.md) for priorities. Project day one is November 1, 2026.
+**Current stage:** The Taos and Santa Fe catalog, artist intake, curator email, public calendar, and mobile guest planner are live. The released planner routes within central Taos. The [storefront and Stripe design](14-STOREFRONT-AND-STRIPE.md) sets the one-artwork pilot and its acceptance checks. Use [the release handoff](../SESSION_STATE.md) for deployment status. Project day one is November 1, 2026.
 
 Use the approved prototype’s varied page layouts for the live catalog. Keep the header, footer and major sections in a shared 1600px maximum-width container. Render the first page of each catalog view on the server. Verify on a wide desktop and a narrow phone and confirm that the browser can display catalog content from the initial HTML.
 
@@ -26,7 +26,7 @@ Read README.md and 01-WEBSITE-SPEC.md first. The content research supports sourc
 
 Use the [database-driven arts sitemap](09-DATABASE-DRIVEN-ARTS-SITEMAP.md) as a proposal for connected catalog records and discovery. European Cellars is a useful information-architecture reference for faceted catalogs, producer profiles, and detail pages. Do not copy its words, images, design assets, or code. Use the approved ArtSouthwest design and the current two-city scope. Evaluate artist/community-guided Indigenous arts coverage with consent and self-identification. Tours created and guided by the project are a service direction to evaluate, not an approved offer or booking integration.
 
-Use the [account and checkout flow specification](13-ACCOUNT-STUDIO-AND-CHECKOUT-FLOWS.md) for the next account, saved art, saved itinerary and Artist Studio work. The current staged itinerary saves are browser-local. Review can be tested separately from live payments.
+Use the [account and checkout flow specification](13-ACCOUNT-STUDIO-AND-CHECKOUT-FLOWS.md) for account, saved art, saved itinerary and Artist Studio work. The live guest saves stay in that visitor’s browser. Test hosted account sync and provider payment separately.
 
 The [current artist intake brief](12-ARTIST-INVITATION-AND-INTAKE.md) sets **20% commission on completed artwork sales through the platform**. Record the disclosure in intake and agree seller terms, fees and payouts before checkout. The festival model is separate.
 

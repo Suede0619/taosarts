@@ -2,6 +2,8 @@
 
 December 4, 2026 · Design for production review. See the [release rounds](11-MVP-RELEASE-ROADMAP.md) for implementation order.
 
+The [storefront and Stripe design](14-STOREFRONT-AND-STRIPE.md) records the later one-artwork checkout decision, the implemented sandbox path and the remaining live acceptance checks.
+
 ## Visitor account and saved plans
 
 Keep browsing, artist inquiries and the planner open to everyone. Use one ArtSouthwest identity. A person who sells artwork can also save works, plan visits and buy from other sellers with the same account.
