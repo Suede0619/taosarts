@@ -1,6 +1,6 @@
 # ArtSouthwest. What’s next
 
-The release pair is on both `main` branches and passed hosted staging with fictional records and separate data and storage. The [release handoff](SESSION_STATE.md#december-6-artist-storefront-and-single-artwork-checkout) records the storefront checks. The [launch checklist](MVP-LAUNCH.md) gives the owner actions and acceptance checks for accounts, calendar, Mailchimp and Stripe Connect.
+The [mobile release handoff](SESSION_STATE.md#december-6-mobile-swipe-discovery-and-santa-fe-planning) records the direct swipe entry and Taos and Santa Fe planner checks. The [launch checklist](MVP-LAUNCH.md) gives the owner actions and acceptance checks for accounts, calendar, model ranking, Mailchimp and Stripe Connect.
 
 | Order | Work I’m handling | What counts as done |
 |---|---|---|

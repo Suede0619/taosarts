@@ -1,10 +1,10 @@
 # ArtSouthwest MVP launch
 
-The launch covers Taos and Santa Fe discovery, a mobile concierge and saved plans, artist intake, a curated calendar and weekly newsletter, and an artwork purchase pilot. The current route engine uses verified central Taos stops. Santa Fe has a browsable catalog and its own calendar.
+The launch covers Taos and Santa Fe discovery, a mobile concierge and saved plans, artist intake, a curated calendar and weekly newsletter, and an artwork purchase pilot. The [mobile handoff](website-spec/15-MOBILE-DISCOVERY.md) describes the swipe route and the Taos and Santa Fe starter itineraries, along with the remaining account and provider checks.
 
 The [storefront and Stripe design](website-spec/14-STOREFRONT-AND-STRIPE.md) records the current decision to launch with one artwork per charge, guest Checkout and approved seller payouts. It includes the earlier decisions that it supersedes and the tests required before accepting money.
 
-The source is on `main` in both repositories. The release pin pairs [catalog `309544c`](https://github.com/Suede0619/sw-arts-website/commit/309544ca0a86a742033c5e000cfc59a74fd6932b) with [intake `3549fda`](https://github.com/Suede0619/asw_artist_webform/commit/3549fda598485d9f61b36453c2cf873dc209117b). The [staging catalog](https://artsouthwest-mvp1-rehearsal.onrender.com/plan) shares sanitized fixtures with the [staging curator desk](https://mvp1-curator.artsouthwest.com/review) through an isolated Neon branch and a private uploads bucket. The [release handoff](SESSION_STATE.md#december-6-artist-storefront-and-single-artwork-checkout) records verification.
+The release pin pairs [catalog `bd3c5ba`](https://github.com/Suede0619/sw-arts-website/commit/bd3c5ba8d98690b7bae01e38f60e12c4b5bec18e) with [intake `baac22c`](https://github.com/Suede0619/asw_artist_webform/commit/baac22ce4c01eb758a0f18b52c97f9b3965ed895). The [staging discovery experience](https://artsouthwest-mvp1-rehearsal.onrender.com/discover) shares sanitized fixtures with the [staging curator desk](https://mvp1-curator.artsouthwest.com/review) through an isolated Neon branch and a private uploads bucket. The [release handoff](SESSION_STATE.md#december-6-mobile-swipe-discovery-and-santa-fe-planning) records verification.
 
 ## Owner actions
 
@@ -34,6 +34,7 @@ The source is on `main` in both repositories. The release pin pairs [catalog `30
 1. For routine provider setup, save secret environment variables directly in Render. Use **artsouthwest-mvp1-rehearsal** for sandbox credentials and **artsouthwest-web** for production. Use **Environment → Edit → Save only** so the paired revision can be selected for the next deploy. The existing release key can deploy revisions and read settings. If delegating secret updates, grant **Environment variables and secret files → Read & write** for the relevant service and store the replacement key privately. [Render Dashboard](https://dashboard.render.com/) · [Workspace API key permissions](https://render.com/docs/api-keys)
 2. For production account email, choose the sender domain and approve credentials for Neon Auth’s custom SMTP relay. The application uses email codes and the exact catalog origin as its trusted domain. The release operator handles the branch configuration, generates the cookie secret and enters the server settings when authorized. [Neon Auth production checklist](https://neon.com/docs/auth/production-checklist)
 3. Identify two internal inboxes for account tests. Verify sign-in on a phone, sign in again on a second device and confirm the same saves and plans appear. Confirm a private collection image stays private after signing out. Then approve the first cohort invite. The artist intake already accepts submissions and sends transactional emails.
+4. To activate model-ranked routes, save the approved API project key as `ITINERARY_OPENAI_API_KEY` in the staging Render service. Test typed and spoken requests in both cities and check the suggested routes against venue schedules before saving the corresponding production secret. [Render environment variables](https://render.com/docs/configure-environment-variables)
 
 ## Calendar source coverage
 
@@ -49,7 +50,7 @@ The first live worker pass found 45 dated source records and queued five Taos an
 ## Release acceptance
 
 - Pin the catalog commit in the intake build. Rehearse the same build in hosted staging on the isolated Neon branch with its own private media and real sending and payments disabled.
-- Verify swipes, keyboard controls, flips, tap targets, location and microphone permissions on phones. Verify plan editing, saved plans and actual account sync. Extend and test the route engine against Santa Fe venues if Santa Fe itineraries are part of launch acceptance.
+- Verify swipes, keyboard controls, flips, tap targets, location and microphone permissions on phones. Verify plan editing, saved plans and actual account sync. Check Santa Fe venue hours, access and tickets against the starter itinerary before recommending a date.
 - Release guest concierge and the moderated calendar after the hosted check. Verify the worker queues current listings, an administrator can approve public submissions, and unpublished photos stay private.
 - Activate email login after verification codes, sign-out and retention work across devices. Connect Mailchimp signup independently of campaign sending. Send the internal weekly preview and verify confirmations, unsubscribe, footer, campaign reporting and archive after approval.
 - Rehearse Stripe Checkout with the first artist and buyer. Complete live checkout work for inventory changes, product-page purchase actions, fulfillment, refunds, disputes and live payout reconciliation. Route marketplace purchase actions through Stripe before enabling real payments. Keep checkout behind the release gate until the test transfer and fee both reconcile.

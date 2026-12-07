@@ -4,7 +4,7 @@ The [artist intake service](https://github.com/Suede0619/asw_artist_webform) has
 
 Use the [MVP1 scope](10-MVP1-WEBSITE-SCOPE.md) for the Taos and Santa Fe catalog, first Taos itinerary and editorial preview priorities. Read the October history below in its original context.
 
-**Current stage:** The Taos and Santa Fe catalog, artist intake, curator email, public calendar, and mobile guest planner are live. The released planner routes within central Taos. The [storefront and Stripe design](14-STOREFRONT-AND-STRIPE.md) sets the one-artwork pilot and its acceptance checks. Use [the release handoff](../SESSION_STATE.md) for deployment status. Project day one is November 1, 2026.
+**Current stage:** The Taos and Santa Fe catalog, artist intake, curator email, public calendar, and mobile guest planner are live. The [mobile handoff](15-MOBILE-DISCOVERY.md) records the swipe entry, route coverage and remaining work against the designer’s prototype. The [storefront and Stripe design](14-STOREFRONT-AND-STRIPE.md) sets the one-artwork pilot and its acceptance checks. Use [the release handoff](../SESSION_STATE.md) for deployment status. Project day one is November 1, 2026.
 
 Use the approved prototype’s varied page layouts for the live catalog. Keep the header, footer and major sections in a shared 1600px maximum-width container. Render the first page of each catalog view on the server. Verify on a wide desktop and a narrow phone and confirm that the browser can display catalog content from the initial HTML.
 

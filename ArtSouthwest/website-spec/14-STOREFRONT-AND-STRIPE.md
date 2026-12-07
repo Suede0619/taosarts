@@ -7,7 +7,7 @@ Launch checkout with one artwork per order. Collectors can save several works in
 | Earlier direction | Current decision |
 |---|---|
 | Show and festival research led the October proposals. | The ongoing product is the ArtSouthwest art and destination platform. Festivals and events support discovery. Denver event economics remain separate. |
-| October’s prototype was Taos-first. | The catalog and editorial calendar cover Taos and Santa Fe. The released itinerary engine uses verified central Taos stops. Tucson remains a later expansion. |
+| October’s prototype was Taos-first. | The catalog and editorial calendar cover Taos and Santa Fe. The [mobile discovery release](15-MOBILE-DISCOVERY.md) includes starter itineraries in both cities. Tucson remains a later expansion. |
 | October’s proposed sales went to the artist or gallery website without an ArtSouthwest commission. | The current invitation discloses a 20% commission on completed sales placed through ArtSouthwest. Direct and gallery referrals remain under the seller’s terms. |
 | The prototype and mobile design used demonstration checkout and test payment links. | Stripe Connect is the purchase system for the marketplace. The paid pilot starts with curator-approved, artist-sold work. A sandbox payment link exchanged in a demo conversation does not settle a marketplace order. |
 | Early planning considered multiple purchases in one checkout. | Start with one artwork, one seller and one order. Wait for evidence of repeat multi-piece orders before adding a cart. |
@@ -40,7 +40,7 @@ Create one Stripe Connect destination charge per launched order. Calculate the a
 
 | Audience | Current path | Acceptance still due |
 |---|---|---|
-| Tourists and collectors | Public browse, moderated calendar, mobile Taos routes, saved works, profile and artwork links. | Verify voice on real phones, complete Santa Fe routing if it is part of the launch promise, and test account sync across devices. |
+| Tourists and collectors | Public browse, moderated calendar, mobile Taos and Santa Fe routes, saved works, profile and artwork links. | Verify voice on real phones and test account sync across devices. |
 | Artists | Private intake and draft, curator review, approved public gallery, individual links and publication email. Stripe seller setup is available in the sandbox flow. | Run the first invited artist through live intake and an actual sandbox seller through Stripe. Confirm who can sell each piece and who fulfills it. |
 | Curator and operations | Private queues, published links, sandbox order history, daily discovery and approval. | Assign owners for inventory exceptions, shipment, support, refunds, disputes and reconciliation. Connect the audience and verify Mailchimp confirmations and a test issue. |
 | Finance | Simulated Checkout, application-fee arithmetic, unique-work holds, signed reconciliation and sold display. | Complete real sandbox Checkout and verify the artist balance, platform fee, payout and refund in Stripe. Approve seller terms, tax and shipping, the settlement merchant and the refund and dispute process before a live payment. |
