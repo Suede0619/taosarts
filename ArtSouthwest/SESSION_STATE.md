@@ -1,5 +1,19 @@
 # ArtSouthwest handoff
 
+## December 6 mobile concierge, calendar and launch
+
+Both `main` branches and both `mvp2/editorial-calendar` branches contain the same paired release. The intake pins [catalog `2738938`](https://github.com/Suede0619/sw-arts-website/commit/27389388660bbf6af8d7d08e865aba92c386f6bb). Render reports [intake `48d6beb` live](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dcb0nsgu01pc73eofdgg). The production start command supplies overridable defaults for `EDITORIAL_ENABLED`, `EDITORIAL_JOBS` and `MOBILE_VISIT_ENABLED`. The existing release key could update the start command and deploy but returned HTTP 403 on direct environment writes. Production Neon applied the additive schema migrations through 005.
+
+The live checks covered the mobile concierge in `/plan`, `/saved`, a simulated touch swipe at phone width, typed route refinement, Google Maps directions and an itinerary saved on the device. They also covered both city calendar routes, the event form, weekly archive, newsletter teaser, artist intake, curator desk and staff route isolation. The discovery deck covers both cities. Itinerary routing uses the verified central Taos stop set.
+
+The calendar accepts organizer and contact details, dates, a source link and an optional photo. A curator approves, declines, revises or withdraws submissions. The first live worker pass found 45 dated records and queued five Taos and six Santa Fe candidates. Taos Center for the Arts worked in staging and appeared under sources needing attention in production. The [launch checklist](MVP-LAUNCH.md) records the source coverage and the Tempo feed still needed. New reader subscriptions use the homepage's email-only Mailchimp form when the provider is configured. The live page currently displays the signup teaser.
+
+Hosted staging uses a schema-only Neon branch and a private bucket with the 76 fingerprinted public venue photos. Its Render deploy used the same exact paired commits and passed mobile, account availability, two-city moderator approval and photo isolation checks. The staging discovery rehearsal queued 11 Taos and six Santa Fe candidates. Catalog tests passed 15 browser cases. Intake passed 22 automated cases and two browser journeys. Production holds no staging fixtures. [Staging catalog](https://artsouthwest-mvp1-rehearsal.onrender.com/plan) · [Staging curator desk](https://mvp1-curator.artsouthwest.com/review)
+
+Visitor sign-in has a staging Neon Auth configuration. Real code delivery, a second-device session and production auth remain open. Existing artist intake and curator sign-in continue using their own flows. The Stripe sandbox work adds hosted seller onboarding, one-work checkout with a 20% application fee, and signed Checkout reconciliation. Tests simulated Stripe. Actual sandbox balances, live art purchases, sponsorship payments, Mailchimp signup and weekly sending await provider setup and acceptance. The [launch checklist](MVP-LAUNCH.md) has the actions for the owner and the tests needed before a cohort launch.
+
+Known rollback pair is catalog `bbb73d4` and intake `9a8e5e4`. The previous [Render deploy](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dcanhaqvcj2c73ailtg0) and the original start command `node scripts/domain-origin.mjs` are available if required.
+
 ## December 6 mobile planner and collection preview
 
 The paired `mvp2/editorial-calendar` branches now include the mobile visit experience at `/plan` and `/saved` behind `MOBILE_VISIT_ENABLED`. The catalog builds the Now and Art decks from the approved catalog and editorial feed. The Taos planner uses the existing published-hours route engine with a location or landmark, a numbered map, a timeline and next-day moves. The concierge accepts typed refinements and browser dictation. The static demo uses fictional data and example route times. The previous routes are available with `?classic=1` when the mobile preview is on.

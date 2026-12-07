@@ -1,6 +1,10 @@
-# Access needed for live artist review email
+# ArtSouthwest account setup and access
 
-**Task 1 is complete.** The replacement key can read `artsouthwest-web` and its environment settings. **Start with Task 2.** Render has `MAIL_FROM` and `REPLY_TO` entries, `SMTP_URL` is missing, and `MAIL_DISABLED` is set to `1`. Use Gmail directly to send from and receive curator alerts at `artsouthwest1@gmail.com`.
+The [launch checklist](MVP-LAUNCH.md) lists the remaining owner actions for the mobile concierge, calendar, Mailchimp, and Stripe Connect pilot. The artist intake email setup below is complete.
+
+## Live artist review email
+
+**Tasks 1 and 2 are complete.** The replacement key can read `artsouthwest-web` and its environment settings. Gmail sends the intake receipts and curator alerts. The original recovery steps are available below for credential changes.
 
 ## Task 1 · Restore Render access (complete)
 
