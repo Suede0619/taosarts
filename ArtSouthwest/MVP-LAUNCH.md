@@ -4,7 +4,7 @@ The launch covers Taos and Santa Fe discovery, a mobile concierge and saved plan
 
 The [storefront and Stripe design](website-spec/14-STOREFRONT-AND-STRIPE.md) records the current decision to launch with one artwork per charge, guest Checkout and approved seller payouts. It includes the earlier decisions that it supersedes and the tests required before accepting money.
 
-The release pin pairs [catalog `cb5da68`](https://github.com/Suede0619/sw-arts-website/commit/cb5da68c4902806592f8f8c7b1ceff2cbf69e99f) with [intake `e9eadd8`](https://github.com/Suede0619/asw_artist_webform/commit/e9eadd8b992ecf0f961eae02031ef903ca714fd7). The [staging discovery experience](https://artsouthwest-mvp1-rehearsal.onrender.com/discover) shares sanitized fixtures with the [staging curator desk](https://mvp1-curator.artsouthwest.com/review) through an isolated Neon branch and a private uploads bucket. The [release handoff](SESSION_STATE.md#december-15-catalog-design-and-image-credits) records verification.
+The release pin pairs [catalog `aec7de2`](https://github.com/Suede0619/sw-arts-website/commit/aec7de29a15ae8506e0fa4196baafbc198220675) with [intake `3a98565`](https://github.com/Suede0619/asw_artist_webform/commit/3a985657bd28f1c82c2053420468f5a901c7f76b). The [staging discovery experience](https://artsouthwest-mvp1-rehearsal.onrender.com/discover) shares sanitized fixtures with the [staging curator desk](https://mvp1-curator.artsouthwest.com/review) through an isolated Neon branch and a private uploads bucket. The [release handoff](SESSION_STATE.md#december-15-santa-fe-additions-and-venue-review) records verification.
 
 ## Owner actions
 
