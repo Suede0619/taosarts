@@ -1,6 +1,6 @@
 # ArtSouthwest. What’s next
 
-The [mobile release handoff](SESSION_STATE.md#december-6-mobile-swipe-discovery-and-santa-fe-planning) records the direct swipe entry and Taos and Santa Fe planner checks. The [launch checklist](MVP-LAUNCH.md) gives the owner actions and acceptance checks for accounts, calendar, model ranking, Mailchimp and Stripe Connect.
+The [mobile release handoff](SESSION_STATE.md#december-15-catalog-design-and-image-credits) records the planner and discovery links for Taos and Santa Fe. The [launch checklist](MVP-LAUNCH.md) gives the owner actions and acceptance checks for accounts, calendar, model ranking, Mailchimp and Stripe Connect.
 
 | Order | Work I’m handling | What counts as done |
 |---|---|---|
