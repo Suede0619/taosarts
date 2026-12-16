@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 16 compact controls
+
+[Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dchhbs6c6qcc73cf8cr0) pairs [catalog `62160bd`](https://github.com/Suede0619/sw-arts-website/commit/62160bdd35460dcfc31c158a2de2028a071bc67f) with [intake `4f82ee8`](https://github.com/Suede0619/asw_artist_webform/commit/4f82ee80659adc651def75874daa0ec4c1d4db65). The [rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchhbbutlv9c73f8t3m0) pairs [catalog `d84c8fe`](https://github.com/Suede0619/sw-arts-website/commit/d84c8fe5bc92e75415e95f65fa1303439f22a30e) with [intake `e939284`](https://github.com/Suede0619/asw_artist_webform/commit/e939284b9f57ec52e5cac71fd7814998d2be4428). Both use square buttons and form fields. Vertical padding and typical control heights are 75% of the previous design. The planner’s single-line fields are about 33 px tall. Artist fields measure about 36 px. Narrow gallery features fit the viewport.
+
+Both catalog builds passed 22 browser tests each. Production intake passed 25 API tests and two browser workflows. Rehearsal intake passed 31 API tests and two browser workflows. The [design preview](https://suede0619.github.io/sw-arts-website/) and both hosted releases passed browser checks. The review desk showed six test submissions awaiting approval. No artist decision, campaign or payment change was part of this release.
+
 ## December 16 artist account and checkout rehearsal
 
 The [rehearsal deployment](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchh0em1egvs73d62lgg) pairs [intake `a075246`](https://github.com/Suede0619/asw_artist_webform/commit/a075246539ab7bae8399a4333c87039e8f9ef01e) with [catalog `aa9f847`](https://github.com/Suede0619/sw-arts-website/commit/aa9f8470422e6c4f4ddbc576b3e2433f727725a7) on `mvp2/editorial-calendar`. Production remains on the [prior release](#december-16-artwork-terms-and-sandbox-test). The rehearsal has separate data, storage and Stripe test credentials. General sending remains disabled. A temporary local sender delivers only this test group’s mail. No artist campaign went out.

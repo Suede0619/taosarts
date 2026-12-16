@@ -76,6 +76,8 @@ For documentation-only changes, check relative links, factual consistency, and `
 
 ## Continuing work
 
+Use square corners on every ArtSouthwest button and form field, including button-style links, file selectors and icon buttons. Follow the [compact control sizes](SESSION_STATE.md#december-16-compact-controls) across the catalog, planner, artist and staff screens. Preserve visible keyboard focus, legible text and clearance for select arrows. Check narrow phone and desktop layouts.
+
 Start with [NEXT-STEPS.md](NEXT-STEPS.md) for the current order and [SESSION_STATE.md](SESSION_STATE.md) for verified deployment and branch state. The project lead delegated routine product, engineering and release work. Carry out authorized work and testing independently. Use [ACCESS-NEEDED.md](ACCESS-NEEDED.md) for actions that require the project lead's account access. Keep releases tied to verified evidence and keep invitation sending subject to explicit authorization and an audience with permission to receive it.
 
 The [artist invitation](https://artist.artsouthwest.com/?campaign=taos-artists) welcomes collectors and tourists. Keep the private invitation letter and live landing-page copy aligned when requested. Treat the Mailchimp draft as a separate surface and verify its state before claiming an edit or a send. New and revised artist submissions queue Gmail alerts to the curator inbox with a link to the specific private record. The curator signs in to approve publication or reject and request changes. Never put submissions, original images, recovery links or credentials in public documents.
