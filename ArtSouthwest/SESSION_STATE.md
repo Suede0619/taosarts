@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 16 artist invitation
+
+The [Taos invitation](https://artist.artsouthwest.com/?campaign=taos-artists) and private email draft explain that submission is free and ArtSouthwest charges a 20% commission on completed artwork sales through its website. The invitation keeps the first-edition headline. The checklist covers the artist profile, three to five works for sale, gallery representation, photo credits and permissions. The invitation and upload fields use the same image requirements. The receipt confirms review without promising publication. The release changed no submission rules, commission rates or payment settings. The hosted Mailchimp campaign still needs the revised draft and its own pre-send checks. No campaign or review email was sent.
+
+[Intake `843d824`](https://github.com/Suede0619/asw_artist_webform/commit/843d8249b8203060840146d8e3c53f453d495309) passed the [hosted build](https://github.com/Suede0619/asw_artist_webform/actions/runs/49876967036) with catalog `aec7de2` unchanged. [Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchdqnajnfac739hd9ig) used intake `4c777e4` and kept its separate submission management and checkout tests. Both branches passed 24 backend tests and two browser journeys locally. The [production release](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dchdrgnlot8c73c3qshg) and rehearsal passed checks at five widths from 320 to 1440 pixels. Checks covered the invitation text, asset hashes, campaign links, saved draft return, callback route, catalog and curator hosts. The prior production intake `3a98565` remains available for rollback.
+
 ## December 15 Santa Fe additions and venue review
 
 The [Santa Fe guide](https://artsouthwest.com/santa-fe) now covers 79 places. Of 40 recommendations, 14 already had listings. SITE SANTA FE remains in Experiences. The 26 new entries lead their sections in the supplied order, with eight [galleries](https://artsouthwest.com/santa-fe/galleries), seven [experiences](https://artsouthwest.com/santa-fe/experiences), five [restaurants](https://artsouthwest.com/santa-fe/food) and six [lodging options](https://artsouthwest.com/santa-fe/lodging). The daily gallery spotlight still rotates independently.
