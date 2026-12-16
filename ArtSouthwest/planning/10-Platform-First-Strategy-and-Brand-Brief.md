@@ -39,7 +39,7 @@ The project has no production launch, live transactions, recurring revenue, spon
 
 ## Economics to explain accurately
 
-Core artist submission is free. The current artist offer sets a **20% commission on completed artwork sales through ArtSouthwest**. Agree processing responsibilities and payouts before selling. Do not promise an unfunded net amount. Gallery representation terms, artist payments, tax and shipping remain distinct.
+Core artist submission is free. The current artist offer sets a **20% commission on any sale while listed** and requires 90 days’ notice to delist a work. Agree processing responsibilities and payouts before selling. Do not promise an unfunded net amount. Gallery representation terms, artist payments, tax and shipping remain distinct.
 
 The current founding paid-profile **proposal** is:
 

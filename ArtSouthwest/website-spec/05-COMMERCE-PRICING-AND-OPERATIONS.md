@@ -1,6 +1,6 @@
 # Commerce, partner pricing and operational economics
 
-**Current commission direction.** The [artist intake brief](12-ARTIST-INVITATION-AND-INTAKE.md) sets a 20% commission on completed artwork sales through ArtSouthwest. The October zero-commission model below remains a historical comparison. Confirm the fee basis, payment fees and seller, refund and payout terms before enabling checkout. Apply no charge to artist submissions.
+**Current commission direction.** The [artist intake brief](12-ARTIST-INVITATION-AND-INTAKE.md) sets a 20% commission on any sale while listed. A work stays listed for 90 days after the team receives a delisting request unless it sells or needs earlier removal. The October zero-commission model below remains a historical comparison. Confirm the fee basis, payment fees and seller, refund and payout terms before enabling checkout. Apply no charge to artist submissions.
 
 The [November 21 findings](../research/07-Calendar-Editorial-and-Artist-Intake-2026-11-21.md) add potential ads, sponsored email, paid listing tools and itinerary fees. Core editorial inclusion stays independent of payment. The November 21 discussions did not authorize a charge. The current commission direction above controls the campaign. Require confirmed seller, packing, shipping cost and damage handling for fragile work before quoting delivery.
 

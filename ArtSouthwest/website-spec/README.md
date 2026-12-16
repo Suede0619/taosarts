@@ -20,7 +20,7 @@ GitHub is the source and prototype-hosting choice. The user excludes Sites hosti
 |---|---|
 | Design | Atomic **Audo Copenhagen #11**, adapted with warm ivory, clay/juniper, excellent whole-artwork imagery and accessible type. **Pending your choice.** Aesop #35 is the alternative. |
 | Organizing principle | Region-first, Taos-only launch. Thirteen future destination clusters proposed separately. |
-| Artist offer | The October model assumed zero commission. The [current artist intake](12-ARTIST-INVITATION-AND-INTAKE.md) sets 20% on completed artwork sales through the platform. |
+| Artist offer | The October model assumed zero commission. The [current artist intake](12-ARTIST-INVITATION-AND-INTAKE.md) explains the 20% commission on any sale while listed and the 90-day notice period for delisting. |
 | AI | One contextual ArtSouthwest concierge across every section. Recommend OpenAI Responses API with `gpt-6.1-sol`, subject to a grounded task evaluation. |
 | Experiences | Free editorial inclusion. Earn only on eligible completed bookings through an approved affiliate/direct-referral agreement. |
 | Paid services | Founding proposals: gallery **$150/mo**, restaurant **$99/mo**, lodging **$199/mo**. Disclose paid profiles and preserve independent curation. |

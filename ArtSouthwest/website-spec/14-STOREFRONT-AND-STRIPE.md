@@ -8,7 +8,7 @@ Launch checkout with one artwork per order. Collectors can save several works in
 |---|---|
 | Show and festival research led the October proposals. | The ongoing product is the ArtSouthwest art and destination platform. Festivals and events support discovery. Denver event economics remain separate. |
 | October’s prototype was Taos-first. | The catalog and editorial calendar cover Taos and Santa Fe. The [mobile discovery release](15-MOBILE-DISCOVERY.md) includes starter itineraries in both cities. Tucson remains a later expansion. |
-| October’s proposed sales went to the artist or gallery website without an ArtSouthwest commission. | The current invitation discloses a 20% commission on completed sales placed through ArtSouthwest. Direct and gallery referrals remain under the seller’s terms. |
+| October’s proposed sales went to the artist or gallery website without an ArtSouthwest commission. | Artwork upload discloses a 20% commission on any sale while listed, including direct and gallery sales. Delisting requires 90 days’ notice. Agree on gallery splits before listing. Stripe handles only transactions processed through checkout. |
 | The prototype and mobile design used demonstration checkout and test payment links. | Stripe Connect is the purchase system for the marketplace. The paid pilot starts with curator-approved, artist-sold work. A sandbox payment link exchanged in a demo conversation does not settle a marketplace order. |
 | Early planning considered multiple purchases in one checkout. | Start with one artwork, one seller and one order. Wait for evidence of repeat multi-piece orders before adding a cart. |
 

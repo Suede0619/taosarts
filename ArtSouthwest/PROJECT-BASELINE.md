@@ -1,6 +1,6 @@
 # Current project baseline
 
-The [artist invitation and intake brief](website-spec/12-ARTIST-INVITATION-AND-INTAKE.md) sets the current artist offer. Submission is free. ArtSouthwest charges 20% on completed artwork sales through the platform under agreed seller terms. The campaign and form intake precede any live checkout.
+The [artist invitation and intake brief](website-spec/12-ARTIST-INVITATION-AND-INTAKE.md) sets the current artist offer. Submission is free. The form explains that a 20% commission applies to any sale while listed, including direct and gallery sales. Artists give 90 days’ notice to delist a work. The campaign and form intake precede any live checkout.
 
 The [November 21 findings](research/07-Calendar-Editorial-and-Artist-Intake-2026-11-21.md) frame the [MVP1 scope](website-spec/10-MVP1-WEBSITE-SCOPE.md) as a working preview for prospective partners and funders. Review the two catalogs and central Taos itinerary first. Calendar and editorial samples depend on content clearance and an owner.
 
@@ -60,7 +60,7 @@ After kickoff, the fixed **December 18, 2026, 11:59pm Mountain** New Mexico Arts
 | AI | One contextual concierge across website sections, plus ordinary usable controls and human help | New [website specification](website-spec/README.md) controls the UI/platform proposal. Older manual-service notes describe preparation/fallback. |
 | Catalog | Taos and Santa Fe. **10 artists per city**, with **2–5 works each** | The [release roadmap](website-spec/11-MVP-RELEASE-ROADMAP.md) defines first-release counts and later stages. |
 | Other content | Per city, **10 each** of galleries, experiences, food and lodging. Coffee falls within food. | See MVP1 selection and clearance rules. |
-| Artist economics | Free core submission and **20% commission on completed artwork sales through ArtSouthwest** | This updates the earlier zero-commission website assumption. Seller routing, commission basis, fee allocation, fulfillment and payouts need agreed terms before sales. |
+| Artist economics | Free core submission and **20% commission on any sale while listed**, with 90 days’ notice to delist | This updates the earlier zero-commission website assumption. Seller routing, commission basis, fee allocation, fulfillment and payouts need agreed terms before sales. |
 | Website paid profiles | Founding proposals: gallery $150/month, restaurant $99/month, lodging $199/month | These replace older website partner counts/rates. All 28 targets would yield $4,184/month. Six paid months would yield $25,104 under those assumptions. The project has earned none of that amount. |
 | Experience revenue | Free editorial inclusion. Eligible completed bookings under approved affiliate/direct-referral terms | No assumed operator enrollment, commission, entitlement from clicks or upfront charge for core selection. |
 | Festival financial scenario | Earlier commission-bearing illustration retained separately for comparison | **Not the current website budget, an approved festival fee schedule, or a consolidated forecast.** Its fee assumptions and accounting remain distinct from the current website commission. |

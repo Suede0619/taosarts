@@ -12,7 +12,7 @@ Use the approved prototype’s varied page layouts for the live catalog. Keep th
 
 The early ArtSouthwest work proposed a Taos-first digital art and destination service, with research into artists, works, galleries, experiences, food and lodging. The October 24 website specification organized the work into review gates: specification, design review, prototype, prototype review, then production. The design prototype was built and published separately in `Suede0619/sw-arts-website`; GitHub Pages is a preview, not the final commercial host.
 
-The earlier zero-commission website proposal is historical. The current invitation discloses 20% on completed artwork sales through ArtSouthwest. Denver has separate event economics. The October 25 buyer-led service pivot explores requests, curated briefs and seller-confirmed next steps. It is a proposal and has not changed the prototype, model, pricing or production authority.
+The earlier zero-commission website proposal is historical. The artwork upload step discloses a 20% commission on any sale while listed and 90 days’ notice for delisting. Denver has separate event economics. The October 25 buyer-led service pivot explores requests, curated briefs and seller-confirmed next steps. It is a proposal and has not changed the prototype, model, pricing or production authority.
 
 No live checkout, seller account, booking flow, or catalog partnership is approved by this history. Follow the handoff for the latest runtime verification and open decisions.
 
@@ -28,7 +28,7 @@ Use the [database-driven arts sitemap](09-DATABASE-DRIVEN-ARTS-SITEMAP.md) as a 
 
 Use the [account and checkout flow specification](13-ACCOUNT-STUDIO-AND-CHECKOUT-FLOWS.md) for account, saved art, saved itinerary and Artist Studio work. The live guest saves stay in that visitor’s browser. Test hosted account sync and provider payment separately.
 
-The [current artist intake brief](12-ARTIST-INVITATION-AND-INTAKE.md) sets **20% commission on completed artwork sales through the platform**. Record the disclosure in intake and agree seller terms, fees and payouts before checkout. The festival model is separate.
+The [current artist intake brief](12-ARTIST-INVITATION-AND-INTAKE.md) covers sales through the site, direct sales and gallery sales. Record the disclosure for each work and agree seller terms, fees and payouts before checkout. The festival model is separate.
 
 The public repository may contain concise original research, source/image-reference URLs, factual metadata, schemas, and clearly marked demonstration fields. Raw fetched pages stay in ignored `ART/ArtSouthwest/private/source/website-spec/`. Source visibility is not a commercial image/text license. Obtain permission before publishing third-party artwork, photography, or substantial copied text in a prototype or production catalog. Do not bypass social-media login, CAPTCHA, or other access controls.
 

@@ -2,7 +2,7 @@
 
 ## Executive summary
 
-The first campaign starts with 50 Taos artist prospects. Invite the permissioned audience to submit a profile and three to five available works. A single Mailchimp button takes artists to a branded invitation page. There they can read how the feature works, see the **20% commission on artwork sold through the platform**, and choose to submit their work or request a call.
+The first campaign starts with 50 Taos artist prospects. Invite the permissioned audience to submit a profile and three to five available works. A single Mailchimp button takes artists to a branded invitation page. Artists can read how the feature works and choose to submit their work or request a call. Show the commission and delisting terms beside each artwork upload.
 
 Save each completed field and validated asset into a private canonical database as the artist works. The future website reads only approved, published fields from the same database. Automate saving, validation, receipts, routing and publication after approval. Editors approve bios, artwork, rights and publication. A named team member returns calls. The MVP1 catalog can still select ten artists per city from a larger intake pool.
 
@@ -37,11 +37,11 @@ flowchart TD
 
 | Step | Presentation | Completion |
 |---|---|---|
-| 1. Invitation | Explain the art-first guide, the first edition, commission, materials and what happens after submission. Show **Start my submission** and a quieter **Request a call**. | Record the selected path. No form account is needed to read the invitation. |
+| 1. Invitation | Explain the art-first guide, the first edition, free submission, materials and what happens after submission. Show **Start my submission** and a quieter **Request a call**. | Record the selected path. No form account is needed to read the invitation. |
 | 2. Callback | Ask for name, phone, permission to call, and optional best time or question. | Store the request, display confirmation and assign it once to a monitored queue. A callback grants contact permission for this request. |
 | 3. Artist profile | Collect email alongside the bio, contact details and portrait. Show progress and labeled fields. | Create a private draft when the artist opens the profile. Save edits as they work and allow them to continue in the same browser. |
-| 4. Work submissions | Use repeatable work cards with one image minimum. Show work count and a quick preview. | Between three and five complete, available works with valid images. The artist can add, remove, reorder and edit work cards. |
-| 5. Review | Summarize what may appear publicly, what stays private and what the 20% covers. Let the artist correct each section. | Check the email format at submission. Record acknowledgments and their version. Confirm authority to submit each work and identify any representation or rights restriction. |
+| 4. Work submissions | Use repeatable work cards with one image minimum. Show the listing terms after the seller details and before the photos. Require an acknowledgment for each work. | Between three and five complete, available works with valid images. The artist can add, remove, reorder and edit work cards. |
+| 5. Review | Summarize what may appear publicly and what stays private. Let the artist correct each section. | Check the email format at submission. Record acknowledgments and their version. Confirm authority to submit each work and identify any representation or rights restriction. |
 | 6. Receipt and editorial review | Show a reference number and send a receipt when email is configured. Let the artist report a sale, correction or withdrawal. | Queue for editorial review with status and owner. An approved catalog record appears only after the publication check. |
 
 Mobile is the primary acceptance surface. Use an ordinary file-picker control, visible field labels, keyboard operation, inline errors and an error summary. Retain completed fields when an upload fails. Support a secure email resume link, expiry, reissue and progress through the draft. The submitting artist can review, reopen an authorized change request or withdraw. Define retention, deletion, backup and who can recover draft data before launch.
@@ -52,7 +52,7 @@ Mobile is the primary acceptance surface. Use an ordinary file-picker control, v
 |---|---|---|
 | Artist | Display name, private email, private phone, public locality and state, short bio, portrait, portrait credit and authority to share it. | Pronouns, website, public contact link, studio visit information if invited and verified. Collect any legal or payout identity later through the seller process. |
 | Work | Title or explicit untitled label, short narrative, medium, height and width, depth when applicable, dimensions unit, price, currency, available status, one image, credit, rights declaration, and whether artist or gallery handles the sale. | Year, edition and edition size, framed size, installation notes, additional images, alt-text suggestion, pickup/shipping context, location of work and gallery contact where authorized. |
-| Permissions | Submitter has authority to share the material for review. Capture the scope of any proposed public use and who can grant it. Record the artist’s acknowledgment of the commission disclosure. | Restrictions, expiration, credit requirements, approvals from galleries or photographers, and separately documented agreement to sell through the site. Marketing opt-in is separate and optional. |
+| Permissions | Submitter has authority to share the material for review. Capture the scope of any proposed public use and who can grant it. Record the version of the disclosure the artist read for each work. | Restrictions, expiration, credit requirements, approvals from galleries or photographers, and separately documented agreement to sell through the site. Marketing opt-in is separate and optional. |
 
 Validate positive prices, allowed currency, units and required depth for three-dimensional work. Keep retail price, availability and last confirmation time on each record. An interested artist can submit without accepting live selling terms. A representing gallery or price conflict goes to review. Collect no payment or banking information in this form.
 
@@ -95,7 +95,11 @@ First connect the approved artist feed and private media to the catalog. Then pi
 
 ## Commission and rollout
 
-The campaign policy is **20% on completed artwork sales through ArtSouthwest**. This replaces the earlier zero-commission website assumption for this channel. The working basis is the artwork subtotal after approved discounts and refunds, excluding separately itemized tax and shipping. Confirm the basis, payment fees, applicable seller terms, payout, returns and any gallery split before selling. External purchases and referrals require any separate terms to be agreed. There is no submission fee. The form publishes a plain-language disclosure and records its version. This intake does not turn on checkout. See the [baseline](../PROJECT-BASELINE.md) and [commerce specification](05-COMMERCE-PRICING-AND-OPERATIONS.md).
+The form discloses a **20% commission on any sale while the work is listed**. This covers purchases on ArtSouthwest, direct sales and sales through a participating gallery, including buyers the artist finds independently. Agree with the artist and any representing gallery on how to share the commission before listing. Submission is free.
+
+**Delisting requires 90 days’ notice.** The period starts when the team receives the artist’s request. The work remains listed and the commission applies throughout the notice period. The artist uses **Request a correction** and names the work. The team records the effective date and handles removal manually. A sale should be reported immediately with **Report a sold work**. Sale reports, profile withdrawal and urgent rights issues do not wait for the notice period.
+
+The versioned acknowledgment records that the artist read the terms. The seller agreement is separate. Earlier submissions keep their original disclosure until the artist submits a revision. The working basis is the artwork subtotal after approved discounts and refunds, excluding separately itemized tax and shipping. Confirm the basis, processing fees, off-site sale reporting, payment, return and payout arrangements in the seller agreement. The form does not collect commissions or enable checkout. See the [baseline](../PROJECT-BASELINE.md) and [commerce specification](05-COMMERCE-PRICING-AND-OPERATIONS.md).
 
 1. **Test the experience.** Use three to five fictional works and a callback. Test iPhone, desktop and keyboard; resume a draft; reject a 1,079-pixel image; accept a 1,080-pixel image; and retry an interrupted upload and repeat submit.
 2. **Prepare the pilot.** Assign the artist inbox, callback queue, editor and rights reviewer. Confirm terms, permissions, the test URL and a working unsubscribe footer. Seed the catalog with reviewed records only. Verify that private fields and images cannot appear in the public view.

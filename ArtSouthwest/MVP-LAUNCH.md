@@ -4,7 +4,7 @@ The launch covers Taos and Santa Fe discovery, a mobile concierge and saved plan
 
 The [storefront and Stripe design](website-spec/14-STOREFRONT-AND-STRIPE.md) records the current decision to launch with one artwork per charge, guest Checkout and approved seller payouts. It includes the earlier decisions that it supersedes and the tests required before accepting money.
 
-The release pin pairs [catalog `aec7de2`](https://github.com/Suede0619/sw-arts-website/commit/aec7de29a15ae8506e0fa4196baafbc198220675) with [intake `843d824`](https://github.com/Suede0619/asw_artist_webform/commit/843d8249b8203060840146d8e3c53f453d495309). The [staging discovery experience](https://artsouthwest-mvp1-rehearsal.onrender.com/discover) shares sanitized fixtures with the [staging curator desk](https://mvp1-curator.artsouthwest.com/review) through an isolated Neon branch and a private uploads bucket. The [release handoff](SESSION_STATE.md#december-16-artist-invitation) records verification.
+The release pin pairs [catalog `6995aab`](https://github.com/Suede0619/sw-arts-website/commit/6995aabc0be3592be55418a84b1f5af25143cedf) with [intake `b978182`](https://github.com/Suede0619/asw_artist_webform/commit/b978182587fe809b8d72b256a5977d9be7e118f7). The [staging discovery experience](https://artsouthwest-mvp1-rehearsal.onrender.com/discover) shares sanitized fixtures with the [staging curator desk](https://mvp1-curator.artsouthwest.com/review) through an isolated Neon branch and a private uploads bucket. Use the [artist sandbox](https://mvp1-artist.artsouthwest.com/?campaign=taos-artists) with fictional data and images. Email is disabled there. The [release handoff](SESSION_STATE.md#december-16-artwork-terms-and-sandbox-test) records verification.
 
 ## Owner actions
 
