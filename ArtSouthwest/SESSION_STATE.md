@@ -1,5 +1,15 @@
 # ArtSouthwest handoff
 
+## December 16 artist account and checkout rehearsal
+
+The [rehearsal deployment](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchh0em1egvs73d62lgg) pairs [intake `a075246`](https://github.com/Suede0619/asw_artist_webform/commit/a075246539ab7bae8399a4333c87039e8f9ef01e) with [catalog `aa9f847`](https://github.com/Suede0619/sw-arts-website/commit/aa9f8470422e6c4f4ddbc576b3e2433f727725a7) on `mvp2/editorial-calendar`. Production remains on the [prior release](#december-16-artwork-terms-and-sandbox-test). The rehearsal has separate data, storage and Stripe test credentials. General sending remains disabled. A temporary local sender delivers only this test group’s mail. No artist campaign went out.
+
+Browser automation submitted three fictional artists per city with three $1 works each. All six await [staff approval](https://mvp1-curator.artsouthwest.com/review). The mail server accepted six sign-in messages, six receipts and six staff alerts. Inbox placement remains unverified. Staff can preview city grids, profiles and artwork pages before publication. All 56 mobile and desktop preview checks passed. The intake passed 31 automated tests and two browser tests. The catalog passed 22 browser tests.
+
+A separate fictional seller completed passwordless sign-in, draft recovery, approval, per-work agreement, Stripe test setup and publication. A guest paid $1 in Stripe sandbox. The receipt stayed private and the work became unavailable. Stripe recorded a pending seller credit of $0.80 and a gross commission of $0.20. The $0.33 processing fee left ArtSouthwest at −$0.13. The temporary listing, uploads, seller account and local order records were removed. A test credit provides no evidence of a bank payout.
+
+After the group finishes testing, withdraw only the recorded applications, revoke access and reconcile reservations before closing matched test accounts and removing uploads. Keep unresolved records private for retry. Before inviting artists into this workflow, verify dependable transactional email and the hosted seller flow, complete production review and approve the agreement and [commerce checks](website-spec/14-STOREFRONT-AND-STRIPE.md#launch-ownership-and-acceptance).
+
 ## December 16 artwork terms and sandbox test
 
 The [invitation](https://artist.artsouthwest.com/?campaign=taos-artists) says submission is free. The [artwork step](https://artist.artsouthwest.com/apply?campaign=taos-artists) explains the [listing terms](website-spec/12-ARTIST-INVITATION-AND-INTAKE.md#commission-and-rollout) above each photo upload. ArtSouthwest earns 20% on any sale while listed, including direct sales and sales through a participating gallery. The 90 days begin when the team receives a delisting request. A represented work needs an agreed commission split before listing. This supersedes the website-only disclosure below.

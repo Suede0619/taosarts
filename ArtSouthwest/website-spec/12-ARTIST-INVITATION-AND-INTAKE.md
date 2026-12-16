@@ -6,6 +6,10 @@ The first campaign starts with 50 Taos artist prospects. Invite the permissioned
 
 Save each completed field and validated asset into a private canonical database as the artist works. The future website reads only approved, published fields from the same database. Automate saving, validation, receipts, routing and publication after approval. Editors approve bios, artwork, rights and publication. A named team member returns calls. The MVP1 catalog can still select ten artists per city from a larger intake pool.
 
+## December 16 rehearsal
+
+The [isolated artist rehearsal](../SESSION_STATE.md#december-16-artist-account-and-checkout-rehearsal) adds a verified email account before intake. Staff approval sends a one-use link to the dashboard. The artist accepts the agreement for each work and completes Stripe test setup before publication. The dashboard shows listed works, sales, commission and Stripe balances. It records outside sales for manual settlement and schedules delisting after 90 days’ notice. The production journey below remains in place.
+
 ## Implementation
 
 The [artist webform repository](https://github.com/Suede0619/asw_artist_webform) implements intake with React, Vite and Express. The [artist form](https://artist.artsouthwest.com/?campaign=taos-artists) stores submissions in Neon Postgres. A private Neon Object Storage bucket holds originals and previews. The [curator desk](https://curator.artsouthwest.com/) requires staff sign-in. The [public catalog](https://artsouthwest.com/) reads approved publications. The application keeps payments and checkout outside intake.
