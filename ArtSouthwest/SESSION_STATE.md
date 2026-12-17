@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 17 button typography and spacing
+
+Buttons in the catalog, planner, artist dashboard, curator tools and private previews now use regular weight. The artist dashboard leaves 12 pixels between the delisting notice and its action and between the correction button and its explanation. A simulated published account on the hosted rehearsal build verified 36-pixel button height, regular labels and these gaps at 320, 390, 768 and 1440 pixels.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dci0s3q9lscs73b08k9g) pairs [catalog ef6f654](https://github.com/Suede0619/sw-arts-website/commit/ef6f654edfb9493ca713bb80ed81d848f3a0c88b) with [intake 4db3fb2](https://github.com/Suede0619/asw_artist_webform/commit/4db3fb2649242471527f500d32d86a75b304ae80). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dci0sa29lscs73b09hog) pairs [catalog df3df5f](https://github.com/Suede0619/sw-arts-website/commit/df3df5fb746d88453854dcd6429d08a4c6253701) with [intake 06f8682](https://github.com/Suede0619/asw_artist_webform/commit/06f86828849dbf301a56bf03ac7a4a6d09925e66). Both builds passed the catalog and intake suites. Hosted files matched the builds. The [previous release](#december-16-artist-profiles-and-review-controls) remains available for rollback.
+
 ## December 16 artist profiles and review controls
 
 Artist profiles put the portrait at the left edge and the artist’s name above the biography in the adjoining panel. The city and Artists links share the artwork breadcrumb layout. When a biography begins with the full name followed by a lowercase continuation, the heading supplies the name. The saved biography stays intact.
