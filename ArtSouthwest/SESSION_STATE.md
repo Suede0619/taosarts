@@ -1,5 +1,13 @@
 # ArtSouthwest handoff
 
+## December 16 artist profiles and review controls
+
+Artist profiles put the portrait at the left edge and the artist’s name above the biography in the adjoining panel. The city and Artists links share the artwork breadcrumb layout. When a biography begins with the full name followed by a lowercase continuation, the heading supplies the name. The saved biography stays intact.
+
+The [review desk](https://mvp1-curator.artsouthwest.com/review) shows a private portrait or initial beside each submission. Review, editorial, intake and seller actions use compact square buttons. The rehearsal preview links still open new tabs. Signed-in checks covered all six profiles and portraits, all four preview actions, the return path and widths from 320 to 1440 pixels. Signed-out requests for the portrait files returned 401.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchk8k0u01pc73bbecog) pairs [catalog 4093e14](https://github.com/Suede0619/sw-arts-website/commit/4093e14eaeab0467e6ef47cf0ac7d3f7071f727a) with [intake 9e522fe](https://github.com/Suede0619/asw_artist_webform/commit/9e522fe508860ed54a9b1b1c5e48c286b4941698). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dchk8ot9fdbs73d08ugg) pairs [catalog 8cbf733](https://github.com/Suede0619/sw-arts-website/commit/8cbf7339f96d4eb3354694cdd67c8980ce5db246) with [intake b1cb56f](https://github.com/Suede0619/asw_artist_webform/commit/b1cb56f69a3b9f7209e882dd4dd3ffa01b8a3ffc). Rehearsal passed 28 catalog, 40 backend and seven intake browser tests. Production passed 27 catalog, 26 backend and five intake browser tests. Hosted assets matched both builds. The [previous release](#december-16-curator-toolbar) remains available for rollback.
+
 ## December 16 curator toolbar
 
 The [review desk](https://mvp1-curator.artsouthwest.com/review) uses compact square buttons. The selected section stays green. Hover, press and keyboard focus each have a distinct appearance. Refresh and Sign out keep their text labels alongside icons. On phones the controls form two columns.
