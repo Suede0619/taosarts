@@ -14,7 +14,7 @@ The [isolated artist rehearsal](../SESSION_STATE.md#december-16-artist-account-a
 
 The [artist webform repository](https://github.com/Suede0619/asw_artist_webform) implements intake with React, Vite and Express. The [artist form](https://artist.artsouthwest.com/?campaign=taos-artists) stores submissions in Neon Postgres. A private Neon Object Storage bucket holds originals and previews. The [curator desk](https://curator.artsouthwest.com/) requires staff sign-in. The [public catalog](https://artsouthwest.com/) reads approved publications. The application keeps payments and checkout outside intake.
 
-The invitation opens the artist profile directly. The artist enters their email on the same page as the bio. The form checks the address format at final submission. The artist can return in the same browser or save a private link for one use within 180 days. Configure a transactional sender for verified-email sign-in and mailed receipts. Collectors can browse without accounts. The reviewer enables publication after confirming permissions, credits, seller routing, price and availability. The current rollout supports JPEG, PNG and WebP. Convert HEIC to JPEG for this release.
+The invitation opens the artist profile directly. The artist enters their email on the same page as the bio. The form checks the address format at final submission. The artist can return in the same browser or save a private link for one use within 180 days. Configure a transactional sender for verified-email sign-in and mailed receipts. Collectors can browse without accounts. The reviewer enables publication after confirming publication consent, artwork permissions, artwork photo credits, seller routing, price and availability. The current rollout supports JPEG, PNG and WebP. Convert HEIC to JPEG for this release.
 
 ## Journey
 
@@ -54,17 +54,19 @@ Mobile is the primary acceptance surface. Use an ordinary file-picker control, v
 
 | Record | Required for submission | Optional or conditional |
 |---|---|---|
-| Artist | Display name, private email, private phone, public locality and state, short bio, portrait, portrait credit and authority to share it. | Pronouns, website, public contact link, studio visit information if invited and verified. Collect any legal or payout identity later through the seller process. |
+| Artist | Display name, private email, private phone, public locality and state, short bio and portrait. | Pronouns, website, public contact link, studio visit information if invited and verified. Collect any legal or payout identity later through the seller process. |
 | Work | Title or explicit untitled label, short narrative, medium, height and width, depth when applicable, dimensions unit, price, currency, available status, one image, credit, rights declaration, and whether artist or gallery handles the sale. | Year, edition and edition size, framed size, installation notes, additional images, alt-text suggestion, pickup/shipping context, location of work and gallery contact where authorized. |
-| Permissions | Submitter has authority to share the material for review. Capture the scope of any proposed public use and who can grant it. Record the version of the disclosure the artist read for each work. | Restrictions, expiration, credit requirements, approvals from galleries or photographers, and separately documented agreement to sell through the site. Marketing opt-in is separate and optional. |
+| Permissions | The artist confirms permission to submit each work and its photos for review. Capture the scope of any proposed public use and who can grant it. Record the version of the disclosure the artist read for each work. | Restrictions, expiration, credit requirements, approvals from galleries or photographers, and separately documented agreement to sell through the site. Marketing opt-in is separate and optional. |
 
 Validate positive prices, allowed currency, units and required depth for three-dimensional work. Keep retail price, availability and last confirmation time on each record. An interested artist can submit without accepting live selling terms. A representing gallery or price conflict goes to review. Collect no payment or banking information in this form.
 
 ## Image requirements
 
+The artist uploads a portrait and can replace or remove it while editing. The form assumes the artist can share the portrait and asks for no separate permission or credit. Artist pages, curator previews and weekly features show portraits without captions. The site uses the artist’s name as fallback alt text.
+
 Every image, including the portrait and any additional detail photos, must be **at least 1,080 pixels on the longest side**, measured from the decoded image after orientation. A 1,080 × 720 image qualifies. A 1,079 × 1,079 image does not. A browser check gives quick feedback, and server-side decoding enforces the requirement before acceptance. Never upscale a rejected file to make it qualify.
 
-Support JPEG, PNG and WebP. Support HEIC on iPhone only if the server can decode, validate and create a preview reliably. If the format fails, explain how to upload a JPEG. Set a documented file limit and reject malformed content. Save originals in private object storage. Generate public derivatives with metadata stripped and orientation corrected. Keep the original credit and permissions with the asset record. Show progress, per-file retry and a thumbnail. Use authenticated or short-lived asset URLs for drafts. The public site serves only approved derivatives.
+Support JPEG, PNG and WebP. Support HEIC on iPhone only if the server can decode, validate and create a preview reliably. If the format fails, explain how to upload a JPEG. Set a documented file limit and reject malformed content. Save originals in private object storage. Generate public derivatives with metadata stripped and orientation corrected. Keep photographer credits and permissions with each artwork photo. Show progress, per-file retry and a thumbnail. Use authenticated or short-lived asset URLs for drafts. The public site serves only approved derivatives.
 
 ## Database, automation and review
 
@@ -115,6 +117,6 @@ The catalog builder owns implementation and automated checks. The city lead owns
 
 ## How staff verify and publish submissions
 
-The artist receives a reference when submitting. Staff open the private review desk, search by that reference and review the profile, portrait, work photos, prices, availability and permission. Staff confirm clearance and choose **Publish**. The website reads the resulting public version on its next catalog request. Artist email, phone, internal notes and original images remain private. An artist’s sale report or withdrawal removes the affected work or profile from the public catalog.
+The artist receives a reference when submitting. Staff open the private review desk, search by that reference and review the profile, portrait, artwork photos, prices, availability, artwork credits and permissions. Staff confirm clearance and choose **Publish**. The website reads the resulting public version on its next catalog request. Artist email, phone, internal notes and original images remain private. An artist’s sale report or withdrawal removes the affected work or profile from the public catalog.
 
 Neon Postgres holds the submissions and media metadata. Private Neon Object Storage holds the original files and previews. Use the review desk for normal operations. For a technical check, compare `applications`, `assets` and `publications` in Neon Console on the branch the form is using. See the [deployment runbook](https://github.com/Suede0619/asw_artist_webform/blob/main/DEPLOYMENT.md).
