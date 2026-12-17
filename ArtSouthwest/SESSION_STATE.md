@@ -1,5 +1,13 @@
 # ArtSouthwest handoff
 
+## December 16 artwork navigation
+
+Each artwork has two [breadcrumb links](website-spec/14-STOREFRONT-AND-STRIPE.md#artwork-pages-and-purchase-options). The city opens its art collection and the artist opens their profile. Curator previews keep both destinations inside the private review area. **Acquire this work** opens checkout when eligible. **Inquire about this work** offers a call when checkout is unavailable. The public site still takes inquiries only.
+
+[Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dchk1i8u01pc73bamidg) pairs [catalog 7a0c4f4](https://github.com/Suede0619/sw-arts-website/commit/7a0c4f48759b5f7cb5b130a0dbdcd5e9de7a4e96) with [intake 9bcc8a9](https://github.com/Suede0619/asw_artist_webform/commit/9bcc8a9fe99c3e7d591f49f02cf2882e49f5995f). [Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchk1eivcj2c73c97ao0) pairs [catalog 622278f](https://github.com/Suede0619/sw-arts-website/commit/622278fadf06ec298e13e6c36c0393f775962275) with [intake 101f162](https://github.com/Suede0619/asw_artist_webform/commit/101f162e34ac77a0ab1d38766485e3021682be9f). Both catalog suites passed, with 26 production and 27 rehearsal browser tests. Intake passed 26 backend and three browser tests in production and 40 backend and five browser tests in rehearsal.
+
+All 18 artwork previews showed the two correct links and the acquisition label at 320, 390 and 1380 px. Browser checks followed 14 links across both cities. The [prototype release](https://github.com/Suede0619/sw-arts-website/actions/runs/49954593599) and [production build](https://github.com/Suede0619/asw_artist_webform/actions/runs/49954672463) passed. Hosted assets matched both catalog builds and the design preview. The [previous pairs](#december-16-seller-agreement-and-commissions) remain available for rollback.
+
 ## December 16 seller agreement and commissions
 
 The [artist dashboard](https://mvp1-artist.artsouthwest.com/apply?manage=1) shows each approved work once. The [seller terms](website-spec/12-ARTIST-INVITATION-AND-INTAKE.md#commission-and-rollout) reserve 20% of the artwork price across all channels. Reported sales leave the catalog immediately. Artists can resume unpaid commissions. The 90-day wait applies to unsold works and starts when ArtSouthwest receives the request.

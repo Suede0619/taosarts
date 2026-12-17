@@ -16,10 +16,10 @@ Launch checkout with one artwork per order. Collectors can save several works in
 
 ## Artwork pages and purchase options
 
-The artwork title and artist name open the detail column. The price sits below the medium, dimensions, year and edition. Phones show the artwork first, followed by the same information.
+The two links above the artwork open the city’s art collection and the artist’s profile. In the curator preview, both stay within the private catalog. The artwork title and artist name open the detail column. The price sits below the medium, dimensions, year and edition. Phones show the artwork first, followed by the same information.
 
-- **Purchase now** opens Stripe test checkout for an eligible, available work in the sandbox. The private preview shows the button before publication. Once the work appears in the test catalog, the preview links to its listing. The listing checks availability before offering checkout. A returning buyer can resume a reservation.
-- **Inquire to purchase** opens a call request on the artwork page when online checkout is unavailable. The buyer supplies a name, phone number and consent to a call. Staff can see the request under **Call requests** in the curator desk. The service adds the published title, artist, listing link and gallery when applicable. Staff should check availability and arrange the next step with the seller. A request leaves the work available and collects no payment.
+- **Acquire this work** opens Stripe test checkout for an eligible, available work in the sandbox. The private preview shows the button before publication. Once the work appears in the test catalog, the preview links to its listing. The listing checks availability before offering checkout. A returning buyer can resume a reservation.
+- **Inquire about this work** opens a call request on the artwork page when online checkout is unavailable. The buyer supplies a name, phone number and consent to a call. Staff can see the request under **Call requests** in the curator desk. The service adds the published title, artist, listing link and gallery when applicable. Staff should check availability and arrange the next step with the seller. A request leaves the work available and collects no payment.
 - Sold works and works another buyer has reserved have no purchase action. Production accepts inquiries only. The live payment checks below still apply.
 
 ## From intake to delivery
