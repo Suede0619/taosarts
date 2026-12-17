@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 17 artist dashboard and sales
+
+The artist dashboard shows the profile name above Reference and Status when supplied. In the sandbox, each sale has a divider, artwork heading, sale channel and status. Off-site sales that share a commission payment still have one payment action for the group.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dci15n29lscs73b1b7sg) runs [intake 7e776df](https://github.com/Suede0619/asw_artist_webform/commit/7e776dfb0a3fdb9426c043c841188fa69a9de10b). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dci15q59fdbs73cd3i20) runs [intake ca68939](https://github.com/Suede0619/asw_artist_webform/commit/ca68939e1ede95672abf429440a04a56ad7591e2). Both retain the [previous catalog revisions](#december-17-button-typography-and-spacing). Rehearsal passed 40 backend and seven browser tests. Production passed 26 backend and five browser tests. Simulated accounts verified both hosted summaries and the sandbox sales layout at four widths from 320 to 1440 pixels. Payment processing is unchanged.
+
 ## December 17 button typography and spacing
 
 Buttons in the catalog, planner, artist dashboard, curator tools and private previews now use regular weight. The artist dashboard leaves 12 pixels between the delisting notice and its action and between the correction button and its explanation. A simulated published account on the hosted rehearsal build verified 36-pixel button height, regular labels and these gaps at 320, 390, 768 and 1440 pixels.
