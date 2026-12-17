@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 16 curator toolbar
+
+The [review desk](https://mvp1-curator.artsouthwest.com/review) uses compact square buttons. The selected section stays green. Hover, press and keyboard focus each have a distinct appearance. Refresh and Sign out keep their text labels alongside icons. On phones the controls form two columns.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchk3uc0916s73di76gg) runs [intake 81b19b3](https://github.com/Suede0619/asw_artist_webform/commit/81b19b30a9bd5525c9c4e44eb59e1c54be59d31e). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dchk406q1p3s73cr8vf0) runs [intake d2eccf6](https://github.com/Suede0619/asw_artist_webform/commit/d2eccf6d86b883f327aca65c67755a5891293426). Both retain the [previous catalog revisions](#december-16-artwork-navigation). Rehearsal passed 40 backend and six browser tests. Production passed 26 backend and four browser tests. Hosted files matched both builds. Signed-in rehearsal checks covered all six controls and 12 widths from 320 to 1600 pixels.
+
 ## December 16 artwork navigation
 
 Each artwork has two [breadcrumb links](website-spec/14-STOREFRONT-AND-STRIPE.md#artwork-pages-and-purchase-options). The city opens its art collection and the artist opens their profile. Curator previews keep both destinations inside the private review area. **Acquire this work** opens checkout when eligible. **Inquire about this work** offers a call when checkout is unavailable. The public site still takes inquiries only.
