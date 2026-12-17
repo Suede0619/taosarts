@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 17 button padding
+
+Buttons have one pixel less padding above and below their labels. Standard artist and curator buttons are 34 pixels tall. The dashboard keeps 12 pixels between actions and nearby copy. Square bookmarks and the microphone keep their original size.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dci18utg1s2s739u6hdg) pairs [catalog d22cfbc](https://github.com/Suede0619/sw-arts-website/commit/d22cfbc2b9c2f69b62f9721d489746a6775c61d6) with [intake 5d2a668](https://github.com/Suede0619/asw_artist_webform/commit/5d2a668272edc6ad60b12e6208846d7189482cf0). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dci196e1egvs73e4rnu0) pairs [catalog cea11c0](https://github.com/Suede0619/sw-arts-website/commit/cea11c02df4b0b1fcc991413e7bd91255683460d) with [intake 3868d94](https://github.com/Suede0619/asw_artist_webform/commit/3868d944e2a61d27ae10f596af499386cb1c31c2). Both releases passed the catalog, backend and intake browser tests. Phone and desktop checks verified the two-pixel reduction on both hosted homepages, planners, artist forms and review desks. The [previous release](#december-17-artist-dashboard-and-sales) remains available for rollback.
+
 ## December 17 artist dashboard and sales
 
 The artist dashboard shows the profile name above Reference and Status when supplied. In the sandbox, each sale has a divider, artwork heading, sale channel and status. Off-site sales that share a commission payment still have one payment action for the group.
