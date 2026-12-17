@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 16 artwork pages
+
+The [artwork page](website-spec/14-STOREFRONT-AND-STRIPE.md#artwork-pages-and-purchase-options) puts the title above the artist name and the price below the artwork details. Eligible sandbox listings offer **Purchase now**. Published works without checkout offer **Inquire to purchase**. Call requests go to the private curator desk. Real payments remain off.
+
+[Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dchjbpivcj2c73c6n7c0) pairs [catalog `89e36e1`](https://github.com/Suede0619/sw-arts-website/commit/89e36e1d58e052d7d1a2aa0661e14d4125289a81) with [intake `93f1141`](https://github.com/Suede0619/asw_artist_webform/commit/93f1141e4a1899266abbd8730a87cb21f0bb36ec). [Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchjargu01pc73b8396g) pairs [catalog `9882455`](https://github.com/Suede0619/sw-arts-website/commit/98824550f7d9d3e2d8b43d30243694fc80cf9f98) with [intake `aae3f69`](https://github.com/Suede0619/asw_artist_webform/commit/aae3f69d053cbfada163f45fb00990664bbeef70). Each catalog passed 26 browser tests and the [Pages checks](https://github.com/Suede0619/sw-arts-website/actions/runs/49947703699) passed. Production intake passed 26 API tests and three browser tests. Rehearsal intake passed 32 API tests and four browser tests. A local browser submission reached the private call queue. Checks covered 18 protected works at five widths and six published sandbox works. Production served the verified assets and had no published artworks at the time of testing. Checkout tests used a simulated Stripe response.
+
 ## December 16 artist portraits
 
 Artist profiles place the full portrait against the biography panel. The paragraph width stays within 464 pixels. On phones, the biography follows the image and the mobile menu holds the itinerary link. The [artist form](website-spec/12-ARTIST-INVITATION-AND-INTAKE.md#image-requirements) requires the portrait and skips a separate permission question and credit field. The catalog, weekly features and curator desk omit portrait captions, including credits from earlier records. Artwork photos still require credit and permission. The artist still consents to profile publication.
