@@ -8,7 +8,7 @@ Save each completed field and validated asset into a private canonical database 
 
 ## December 16 rehearsal
 
-The [isolated artist rehearsal](../SESSION_STATE.md#december-16-artist-account-and-checkout-rehearsal) adds a verified email account before intake. Staff approval sends a one-use link to the dashboard. The artist accepts the agreement for each work and completes Stripe test setup before publication. The dashboard shows listed works, sales, commission and Stripe balances. It records outside sales for manual settlement and schedules delisting after 90 days’ notice. The production journey below remains in place.
+The [isolated artist rehearsal](../SESSION_STATE.md#december-16-artist-account-and-checkout-rehearsal) adds a verified email account before intake. Staff approval sends a one-use link to the dashboard. The artist accepts the agreement for each work and completes Stripe test setup before publication. The dashboard shows listed works, sales, commission and Stripe balances. Artists report direct and gallery sales, pay the commission through Stripe and request removal of unsold work from this dashboard. The production journey below remains in place.
 
 ## Implementation
 
@@ -101,11 +101,14 @@ First connect the approved artist feed and private media to the catalog. Then pi
 
 ## Commission and rollout
 
-The form discloses a **20% commission on any sale while the work is listed**. This covers purchases on ArtSouthwest, direct sales and sales through a participating gallery, including buyers the artist finds independently. Agree with the artist and any representing gallery on how to share the commission before listing. Submission is free.
+ArtSouthwest earns **20% of the artwork sale price** whenever a listed work sells, including when the artist finds the buyer or a gallery closes the sale. Exclude separately stated tax and shipping. A gallery’s own fees do not reduce the commission. Submission is free.
 
-**Delisting requires 90 days’ notice.** The period starts when the team receives the artist’s request. The work remains listed and the commission applies throughout the notice period. The artist uses **Request a correction** and names the work. The team records the effective date and handles removal manually. A sale should be reported immediately with **Report a sold work**. Sale reports, profile withdrawal and urgent rights issues do not wait for the notice period.
+The artist reads the disclosure when uploading each work. The private record preserves the version they saw. After approval, the artist accepts the seller agreement for each work in a single list. The [rehearsal dashboard](../SESSION_STATE.md#december-16-seller-agreement-and-commissions) then shows the inventory and offers two actions per listed work.
 
-The versioned acknowledgment records that the artist read the terms. The seller agreement is separate. Earlier submissions keep their original disclosure until the artist submits a revision. The working basis is the artwork subtotal after approved discounts and refunds, excluding separately itemized tax and shipping. Confirm the basis, processing fees, off-site sale reporting, payment, return and payout arrangements in the seller agreement. The form does not collect commissions or enable checkout. See the [baseline](../PROJECT-BASELINE.md) and [commerce specification](05-COMMERCE-PRICING-AND-OPERATIONS.md).
+- **Delist / Sold** removes the work immediately. The artist reports the actual sale price before gallery fees, reviews the 20% commission and pays through Stripe. Canceling payment leaves the balance due. The artist can resume payment under **Sales and payouts**.
+- **Delist / Not sold** starts a 90-day waiting period when ArtSouthwest receives the request. The dashboard shows the removal date. The work stays listed and the 20% commission remains in effect during the wait. Reporting a sale ends the wait. An artist cannot bypass the wait by withdrawing the profile.
+
+The [payment specification](14-STOREFRONT-AND-STRIPE.md#money-and-cart-choices) covers fees, tax, small balances and verification. Public intake records the terms. Staff continue to handle public removal requests and urgent rights issues. The dashboard and payments run only in rehearsal.
 
 1. **Test the experience.** Use three to five fictional works and a callback. Test iPhone, desktop and keyboard; resume a draft; reject a 1,079-pixel image; accept a 1,080-pixel image; and retry an interrupted upload and repeat submit.
 2. **Prepare the pilot.** Assign the artist inbox, callback queue, editor and rights reviewer. Confirm terms, permissions, the test URL and a working unsubscribe footer. Seed the catalog with reviewed records only. Verify that private fields and images cannot appear in the public view.

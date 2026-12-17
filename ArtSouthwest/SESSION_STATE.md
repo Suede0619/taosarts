@@ -1,5 +1,13 @@
 # ArtSouthwest handoff
 
+## December 16 seller agreement and commissions
+
+The [artist dashboard](https://mvp1-artist.artsouthwest.com/apply?manage=1) shows each approved work once. The [seller terms](website-spec/12-ARTIST-INVITATION-AND-INTAKE.md#commission-and-rollout) reserve 20% of the artwork price across all channels. Reported sales leave the catalog immediately. Artists can resume unpaid commissions. The 90-day wait applies to unsold works and starts when ArtSouthwest receives the request.
+
+The [rehearsal deployment](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dchjtlon74is73a19q10) pairs [intake 8849ca7](https://github.com/Suede0619/asw_artist_webform/commit/8849ca7af5afcf15bb7ab6c4f897aead07d06feb) with [catalog 72c9c5e](https://github.com/Suede0619/sw-arts-website/commit/72c9c5e06c51fc59180fca0b9504f279db21de05). Rehearsal migrations 9 and 10 preserved existing records. All six fictional submissions remain. Separate local fixtures completed hosted Stripe sandbox payments for a taxed purchase and a grouped commission. The [verified amounts](website-spec/14-STOREFRONT-AND-STRIPE.md#money-and-cart-choices) supersede the earlier destination charge test. Live tax responsibility and bank payouts still need verification.
+
+[Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dchjtqt9fdbs73cuv8t0) updates the upload disclosure in [intake 30d15b9](https://github.com/Suede0619/asw_artist_webform/commit/30d15b95862c668e5aac848d623511dff689951c) with catalog 89e36e1 unchanged. Live checkout stays off. Rehearsal passed 39 backend tests, five artist browser tests and 27 catalog tests. Production intake passed 26 backend tests and three browser tests. Hosted asset hashes matched both builds. The hosted dashboard rendered a locally supplied approved record at 320, 390 and 1440 px. The prior releases were aae3f69 with 9882455 in rehearsal and 93f1141 with 89e36e1 in production.
+
 ## December 16 artwork pages
 
 The [artwork page](website-spec/14-STOREFRONT-AND-STRIPE.md#artwork-pages-and-purchase-options) puts the title above the artist name and the price below the artwork details. Eligible sandbox listings offer **Purchase now**. Published works without checkout offer **Inquire to purchase**. Call requests go to the private curator desk. Real payments remain off.

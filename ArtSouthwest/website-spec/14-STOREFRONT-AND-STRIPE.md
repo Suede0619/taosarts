@@ -8,7 +8,7 @@ Launch checkout with one artwork per order. Collectors can save several works in
 |---|---|
 | Show and festival research led the October proposals. | The ongoing product is the ArtSouthwest art and destination platform. Festivals and events support discovery. Denver event economics remain separate. |
 | October’s prototype was Taos-first. | The catalog and editorial calendar cover Taos and Santa Fe. The [mobile discovery release](15-MOBILE-DISCOVERY.md) includes starter itineraries in both cities. Tucson remains a later expansion. |
-| October’s proposed sales went to the artist or gallery website without an ArtSouthwest commission. | Artwork upload discloses a 20% commission on any sale while listed, including direct and gallery sales. Delisting requires 90 days’ notice. Agree on gallery splits before listing. Stripe handles only transactions processed through checkout. |
+| October’s proposed sales went to the artist or gallery website without an ArtSouthwest commission. | Artwork upload discloses a 20% commission on any sale while listed, including direct and gallery sales. The gallery rate stays at 20%. Unsold works stay listed for 90 days after ArtSouthwest receives the request. The rehearsal collects outside commissions separately in Stripe. |
 | The prototype and mobile design used demonstration checkout and test payment links. | Stripe Connect is the purchase system for the marketplace. The paid pilot starts with curator-approved, artist-sold work. A sandbox payment link exchanged in a demo conversation does not settle a marketplace order. |
 | Early planning considered multiple purchases in one checkout. | Start with one artwork, one seller and one order. Wait for evidence of repeat multi-piece orders before adding a cart. |
 
@@ -34,11 +34,24 @@ The artwork title and artist name open the detail column. The price sits below t
 
 ## Money and cart choices
 
-Create one Stripe Connect destination charge per launched order. Calculate the application fee from the artwork subtotal in integer cents. A $100.00 artwork allocates $80.00 to the connected artist and $20.00 in gross platform commission. Stripe debits the platform balance for processing fees, refunds and disputes under this charge model. A transfer credits a Stripe balance. A payout moves funds from that balance to a bank account. Reconcile both separately. The sandbox excludes tax and shipping until the pilot terms assign each amount. [Stripe destination charges](https://docs.stripe.com/connect/destination-charges.md?platform=web&ui=stripe-hosted)
+For a site purchase, the sandbox uses [separate charges and transfers](https://docs.stripe.com/connect/separate-charges-and-transfers). Checkout calculates applicable tax from the billing address using a [New Mexico test registration](https://docs.stripe.com/tax/testing). The service verifies the subtotal, tax and payment before marking the order paid. It waits for the actual processing fee on the charge, then transfers the buyer total less that fee and the 20% artwork commission to the connected artist. The artist dashboard checks the credit against Stripe.
+
+| Verified Taos test | USD |
+|---|---:|
+| Artwork | $1.00 |
+| Tax collected | $0.09 |
+| Buyer payment | $1.09 |
+| ArtSouthwest commission | $0.20 |
+| Stripe processing fee | $0.33 |
+| Artist credit including tax | $0.56 |
+
+The rehearsal assigns tax remittance to the artist. Before taking live payments, confirm who must register, report and remit under [New Mexico’s marketplace rules](https://www.tax.newmexico.gov/businesses/wp-content/uploads/sites/4/2021/09/FYI-206.pdf). The test does not settle that question or establish a general tax rate. Shipping remains outside the test.
+
+For outside sales, the artist pays 20% of the artwork price in a separate Stripe checkout. Commissions below [Stripe’s USD minimum](https://docs.stripe.com/currencies#minimum-and-maximum-charge-amounts) accumulate for that artist. Three $1 sales produced one verified $0.60 test payment. Stripe deducted $0.32 from this separate collection, leaving $0.28. Staff must resolve a final balance below $0.50. A seller’s report establishes the sale price in this flow. The site cannot detect an unreported private sale.
 
 | Purchase shape | Stripe design | When to use it |
 |---|---|---|
-| One piece from one artist | One Checkout Session, one destination charge and one inventory hold. | First cohort. The buyer, artist and curator can trace one artwork through payment and handoff. |
+| One piece from one artist | One Checkout Session, one inventory hold and one transfer after fee verification. | First cohort. The buyer, artist and curator can trace one artwork through payment and handoff. |
 | Several pieces from one artist | One destination charge can cover multiple line items for the same connected account. Reserve each piece together and track partial refunds per line. | Add when buyers regularly purchase several pieces from the same artist. |
 | Several artists in one cart | Use separate charges and transfers to pay multiple connected accounts from a platform charge. Track allocation, shipment and refund for each seller. | Consider once order volume covers the operational work. |
 
@@ -51,7 +64,7 @@ Create one Stripe Connect destination charge per launched order. Calculate the a
 | Tourists and collectors | Public browse, moderated calendar, mobile Taos and Santa Fe routes, saved works, profile and artwork links. | Verify voice on real phones and test account sync across devices. |
 | Artists | Private intake and draft, curator review, approved public gallery, individual links and publication email. The [artist rehearsal](../SESSION_STATE.md#december-16-artist-account-and-checkout-rehearsal) verified per-work acceptance and publication with a Stripe test account. | Complete manual Stripe-hosted onboarding with test details and verify the approved production journey before outreach. Confirm who can sell each piece and who fulfills it. |
 | Curator and operations | Private queues, published links, sandbox order history, daily discovery and approval. | Assign owners for inventory exceptions, shipment, support, refunds, disputes and reconciliation. Connect the audience and verify Mailchimp confirmations and a test issue. |
-| Finance | Stripe test Checkout confirmed a $1 guest payment, $0.80 artist credit, $0.20 gross commission, $0.33 processing fee and −$0.13 platform net. | Verify payouts, refunds and reconciliation for exceptions. Approve seller terms, tax and shipping, the settlement merchant and the refund and dispute process before a live payment. |
+| Finance | The $1.09 test payment reconciled to a $0.56 artist credit, a $0.33 processing fee and $0.20 for ArtSouthwest. | Verify payouts, refunds and reconciliation for exceptions. Approve seller terms, tax and shipping, the settlement merchant and the refund and dispute process before a live payment. |
 
 Keep a provider-confirmed expiry rule for reservations. If a Checkout Session creation response is lost, recover with the same idempotency key. An unreconciled reservation belongs in staff review. Before live checkout, verify that an external sale or publication withdrawal can close a payable Stripe session, and that the buyer receives a refund when required. Verify cross-device guest order recovery through a verified address before offering it. [Stripe API idempotency](https://docs.stripe.com/api/idempotent_requests) · [Stripe refunds and disputes](https://docs.stripe.com/connect/marketplace/tasks/refunds-disputes)
 
