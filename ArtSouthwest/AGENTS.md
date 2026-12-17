@@ -76,6 +76,8 @@ For documentation-only changes, check relative links, factual consistency, and `
 
 ## Continuing work
 
+Keep the [homepage sun](SESSION_STATE.md#december-16-artsouthwest-sun-and-favicons) immediately to the left of the ArtSouthwest wordmark on a single line at all widths. Use the same sun for browser tabs across the catalog, artist and curator sites.
+
 Use square corners on every ArtSouthwest button and form field, including button-style links, file selectors and icon buttons. Follow the [compact control sizes](SESSION_STATE.md#december-16-compact-controls) across the catalog, planner, artist and staff screens. Preserve visible keyboard focus, legible text and clearance for select arrows. Check narrow phone and desktop layouts.
 
 Start with [NEXT-STEPS.md](NEXT-STEPS.md) for the current order and [SESSION_STATE.md](SESSION_STATE.md) for verified deployment and branch state. The project lead delegated routine product, engineering and release work. Carry out authorized work and testing independently. Use [ACCESS-NEEDED.md](ACCESS-NEEDED.md) for actions that require the project lead's account access. Keep releases tied to verified evidence and keep invitation sending subject to explicit authorization and an audience with permission to receive it.
