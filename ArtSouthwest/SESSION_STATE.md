@@ -1,5 +1,9 @@
 # ArtSouthwest handoff
 
+## December 17 artist dashboard withdrawal notice
+
+The [sandbox dashboard](https://mvp1-artist.artsouthwest.com/apply?manage=1) no longer shows the withdrawal explanation under Updates to your submission. Withdrawal eligibility is unchanged. The [rehearsal deployment](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dciafdqvcj2c73ciok30) runs [intake 552aef9](https://github.com/Suede0619/asw_artist_webform/commit/552aef903df81a39f75da19c603cafaa280400c7). All 40 backend and seven browser tests passed. A simulated account verified the hosted Stripe return page at phone and desktop widths. Production and the catalog retain the [previous releases](#december-17-button-padding).
+
 ## December 17 button padding
 
 Buttons have one pixel less padding above and below their labels. Standard artist and curator buttons are 34 pixels tall. The dashboard keeps 12 pixels between actions and nearby copy. Square bookmarks and the microphone keep their original size.
