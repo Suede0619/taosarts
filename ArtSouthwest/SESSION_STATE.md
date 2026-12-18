@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 17 venue address divider
+
+The red dash above venue addresses is now 48 pixels wide and remains two pixels thick. Both cities use the same rule across Galleries, Experiences, Dining and Lodging.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dcibj76gekts73effsig) pairs [catalog 0c3af44](https://github.com/Suede0619/sw-arts-website/commit/0c3af44a37ebf247daf6e2f76001c3ea9754fe6a) with [intake 9022df5](https://github.com/Suede0619/asw_artist_webform/commit/9022df5b3740c626ffcb85826f658526a68c4925). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dcibjbgn74is73fnv870) pairs [catalog 343abeb](https://github.com/Suede0619/sw-arts-website/commit/343abeb5ed63b901c8adc0ea2a20f321a3f43f90) with [intake d8b9304](https://github.com/Suede0619/asw_artist_webform/commit/d8b9304fe9de736206b946f5ecd7dbb0a1e1d999). Venue layout, backend and browser tests passed. Phone and desktop checks confirmed the dimensions on both sites.
+
 ## December 17 visitor sign-in emails
 
 The [rehearsal site](https://artsouthwest-mvp1-rehearsal.onrender.com/) now uses **ArtSouthwest** as the [Neon Auth application name](https://neon.com/docs/reference/api/auth/update-neon-auth-config) for visitor emails. The branch configuration confirms the new capitalization. The sender address and sign-in URL are unchanged. No test email was sent.
