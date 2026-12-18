@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 18 rehearsal recovery
+
+The rehearsal catalog, artist portal and curator desk returned HTTP 502 during [Render’s free service incident](https://status.render.com/incidents/lylmjyylqr15). Render showed no running instance. A restart left the service offline. [Redeploying the same release](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dcimusd9fdbs73d9tn3g) restored service at 10:38 a.m. Mountain Time. The rehearsal still pairs intake `610b885` with catalog `d0b5988`. Production stayed online.
+
+Browser checks covered Saved, the planner, What’s On, the artist entry page and signed-in staff views. The calendar returned 48 listings. The hosted assets matched the release. Render was still investigating the incident at 10:39 a.m., so a later start after idling could fail again.
+
 ## December 18 patron planning, calendar and staff review
 
 [My ArtSouthwest](https://artsouthwest.com/saved) separates saved art and places, dated itineraries, the private collection and account preferences. [Spark](https://artsouthwest.com/discover) offers swipe cards, typed requests, browser dictation and a [Lineup](https://artsouthwest.com/discover?tab=lineup) for calendar listings. The plan builder and the dated stop list both appear under My Itineraries. A visitor can share an itinerary as text. Guest choices stay on the device.
