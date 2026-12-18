@@ -1,5 +1,19 @@
 # ArtSouthwest handoff
 
+## December 18 patron planning, calendar and staff review
+
+[My ArtSouthwest](https://artsouthwest.com/saved) separates saved art and places, dated itineraries, the private collection and account preferences. [Spark](https://artsouthwest.com/discover) offers swipe cards, typed requests, browser dictation and a [Lineup](https://artsouthwest.com/discover?tab=lineup) for calendar listings. The plan builder and the dated stop list both appear under My Itineraries. A visitor can share an itinerary as text. Guest choices stay on the device.
+
+The [rehearsal account](https://artsouthwest-mvp1-rehearsal.onrender.com/saved#account) offers sign-in. Production remains device-only pending its own Neon Auth and email configuration. The [staff Patrons view](https://curator.artsouthwest.com/review?section=patrons) reports aggregate counts and recently shared artwork. Private profiles, preferences, dates, photos and messages stay out of that view. Collector offers and payments remain tests. The release added no live checkout or email campaign. Spark uses the catalog planner on both sites. Neither currently has a model key.
+
+The [source report](EVENT-SOURCES.md) records the five official calendars, admission sources and daily refresh. The first run cleared 17 pending rehearsal imports and 15 production imports. The resulting public calendar showed 42 current or upcoming occurrences in Taos and six in Santa Fe. Program imagery covered 46 dates. Two classes used the presenting museum’s photograph. Source credits accompany the images. Reuse permissions remain open for follow-up, including third-party rights for press photographs.
+
+The hosted calendar refresh reached four of five calendars. Taos Center for the Arts returned HTTP 403 to both production and rehearsal. Its 24 dates came from the separate public calendar check. Monitor changes separately until hosted access is available.
+
+The footer links to [Submit an event](https://artsouthwest.com/submit-event). An organizer’s entry stays private until staff approve it. [Editorial](https://curator.artsouthwest.com/review?section=editorial) includes source checks, filtering, a private preview, revisions, photo replacement and withdrawal. The artist and staff pages share the catalog’s 1,600-pixel frame. Two-column forms and queues stack on small screens.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dcidnu3l550s738k58bg) pairs [catalog d0b5988](https://github.com/Suede0619/sw-arts-website/commit/d0b5988eb16b728f8762dd9966313cbaf6b433b4) with [intake 610b885](https://github.com/Suede0619/asw_artist_webform/commit/610b8857bdef87690fff8057aa7e332fa2a599c4). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dcidogtbedkc73ehgat0) pairs [catalog d230c94](https://github.com/Suede0619/sw-arts-website/commit/d230c94e8d951657fdc4fee3955ab455002e9945) with [intake f615d4c](https://github.com/Suede0619/asw_artist_webform/commit/f615d4c73add23c4dee1ead09fdcdeff22417066). The two catalogs passed 89 browser tests. The intake services passed 93 automated checks and 16 browser tests. Local checks covered private uploads, sharing, a second collector, test offers and the event approval cycle. Hosted checks covered account and staff pages from 320 to 1,760 pixels, anonymous access restrictions, all 48 event pages and 27 distinct calendar images on each site. Production sign-in, live payments and a new email-code delivery were outside these checks.
+
 ## December 17 patron navigation
 
 [My Collection](https://artsouthwest-mvp1-rehearsal.onrender.com/saved), Now, Plan and Art use the homepage header and footer. The Catalog link and account controls sit below the main menu. The four tabs and concierge button scroll with the page above the footer. Your Plan opens Saved, and the header reflects changes to the city and saved items.
