@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 17 patron navigation
+
+[My Collection](https://artsouthwest-mvp1-rehearsal.onrender.com/saved), Now, Plan and Art use the homepage header and footer. The Catalog link and account controls sit below the main menu. The four tabs and concierge button scroll with the page above the footer. Your Plan opens Saved, and the header reflects changes to the city and saved items.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dcic1brl550s738e5fi0) pairs [catalog 6eab812](https://github.com/Suede0619/sw-arts-website/commit/6eab812a3e792a91c1818bf44f474bedc77bcaaa) with [intake f7174d6](https://github.com/Suede0619/asw_artist_webform/commit/f7174d6b3aa282a36446d007736d74d54364cad2). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dcic1gcipgvc738ispug) pairs [catalog d0f8ae4](https://github.com/Suede0619/sw-arts-website/commit/d0f8ae4380669360c70e7959324dd130786db474) with [intake c0848df](https://github.com/Suede0619/asw_artist_webform/commit/c0848dfc55472c5ad8d0e3be2dea232b7dae13cf). Both releases passed catalog, backend and browser tests. Hosted checks compared the menus and footers with the homepage and verified all four tabs at desktop and phone widths.
+
 ## December 17 venue address divider
 
 The red dash above venue addresses is now 48 pixels wide and remains two pixels thick. Both cities use the same rule across Galleries, Experiences, Dining and Lodging.
