@@ -1,5 +1,7 @@
 # Mobile discovery and the shared catalog
 
+The [December 18 route specification](16-SPARK-AND-ROUTES.md) supersedes the navigation, voice and planner descriptions below. This page preserves the earlier mobile review.
+
 ArtSouthwest has two visitor experiences. The catalog is the browsable directory of artists, artwork, galleries, experiences, food and lodging. Mobile discovery opens on the Now deck at `/discover`. Both experiences use the catalog’s venue data and Neon’s approved artist, artwork and editorial records. A curator’s approval supplies both surfaces. [Designer handoff repository](https://github.com/vahnp/sw_art_mobile) · [Designer demo](https://vahnp.github.io/sw_art_mobile/)
 
 ## Mobile handoff

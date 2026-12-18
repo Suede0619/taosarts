@@ -1,5 +1,7 @@
 # ArtSouthwest: website specification
 
+The [Spark and My Routes specification](16-SPARK-AND-ROUTES.md) covers patron journeys, manual planning, discovery, calendar stops, sharing, model behavior and the voice roadmap.
+
 The [artist invitation and intake scope](12-ARTIST-INVITATION-AND-INTAKE.md) defines the MVP1 campaign, two conversion steps, callback path, image checks and database-to-catalog workflow.
 
 The [production rounds](11-MVP-RELEASE-ROADMAP.md#production-rounds--december-4-2026) set the current build order. The [account, studio and checkout design](13-ACCOUNT-STUDIO-AND-CHECKOUT-FLOWS.md) defines visitor and artist flows and the commerce release checks.
