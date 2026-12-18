@@ -1,5 +1,13 @@
 # ArtSouthwest handoff
 
+## December 17 rehearsal directory rotation
+
+[Taos galleries](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/galleries) and [Santa Fe galleries](https://artsouthwest-mvp1-rehearsal.onrender.com/santa-fe/galleries) change the spotlight at midnight, 6 a.m., noon and 6 p.m. Mountain Time. Galleries, Experiences, Dining and Lodging each change their listing order at local midnight. Only galleries feature a spotlight. Pages already open stay in place. The first complete cycle starts December 18. With a stable roster, each venue gets every rank in one pass and each gallery gets every time slot in four passes.
+
+The [rehearsal deployment](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dcib8eugekts73ee3vkg) pairs [catalog 7b11c9b](https://github.com/Suede0619/sw-arts-website/commit/7b11c9b29f7239fdc58eb964a584e494b629c3ba) and [intake 1446662](https://github.com/Suede0619/asw_artist_webform/commit/144666293fb863098520fce924d65746315712de). Migration 11 records changes to public venue IDs at startup. Keep IDs stable when editing or relisting. Additions join the remaining turns and removals take effect on the next page load. Restore the [previous pair](#december-17-artist-dashboard-withdrawal-notice) for rollback and retain the history. Production is unchanged.
+
+Node.js 24 passed 42 catalog, 43 backend and seven intake browser tests. Checks covered clock changes, membership edits, restarts, and the initial HTML and search across 136 listings on the hosted rehearsal site.
+
 ## December 17 artist dashboard withdrawal notice
 
 The [sandbox dashboard](https://mvp1-artist.artsouthwest.com/apply?manage=1) no longer shows the withdrawal explanation under Updates to your submission. Withdrawal eligibility is unchanged. The [rehearsal deployment](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dciafdqvcj2c73ciok30) runs [intake 552aef9](https://github.com/Suede0619/asw_artist_webform/commit/552aef903df81a39f75da19c603cafaa280400c7). All 40 backend and seven browser tests passed. A simulated account verified the hosted Stripe return page at phone and desktop widths. Production and the catalog retain the [previous releases](#december-17-button-padding).
