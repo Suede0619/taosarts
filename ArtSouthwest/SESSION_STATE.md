@@ -1,5 +1,13 @@
 # ArtSouthwest handoff
 
+## December 18 full site review
+
+[LOOKHERE.md](../LOOKHERE.md) covers the preceding 48 hours, the practice and production page directory, the journeys for each audience and the test results. It pairs all 136 venues and 48 calendar entries across the sites and links the three practice profiles and seven works. Staff previews, receipts and private records stay behind their respective sign-ins.
+
+Both releases now retain longer routes in the classic planner, number manual map pins correctly, keep a public starting landmark after reload and clear the signed-out notice on login. The practice desk also checks sales and completed delistings before offering a preview. The [practice release](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dcipkd6k1f9s73bqu12g) pairs catalog cbef019 with service a06b204. The [production release](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dcipjhafngtc73efnpvg) pairs catalog 9ca6cd0 with service cb3a621.
+
+Local tests passed 128 cases in practice and 94 in production. The final browser scans covered 220 practice and 210 production pages without reported errors. All 34 available practice previews loaded for staff and denied anonymous access. Two intermittent photo misses and a bookmark timeout passed on repeat checks. The practice service returned 502 again before this review and recovered after a redeploy. The [remaining checks](../LOOKHERE.md#what-still-needs-attention) cover hosting, account configuration, the blocked calendar source, permissions, external services and physical devices.
+
 ## December 18 patron routes and discovery
 
 [Saved](https://artsouthwest.com/saved#saved) builds a manual route from bookmarks. [Spark](https://artsouthwest.com/routes) schedules a day from catalog hours, travel estimates, meal requests and eligible calendar entries. [Discover](https://artsouthwest.com/discover) filters swipe cards by the six catalog categories. Both builders save to [My Routes](https://artsouthwest.com/saved#routes), in visit-date order, with a common photo, time, directions and sharing layout. Existing bookmarks and saved records still work. The [specification](website-spec/16-SPARK-AND-ROUTES.md) covers patron journeys, naming, provider setup and a version 3 voice proposal. The voice prototype has been retired. Artwork inquiry and purchase eligibility are unchanged.
