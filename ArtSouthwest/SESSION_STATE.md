@@ -1,5 +1,13 @@
 # ArtSouthwest handoff
 
+## December 18 afternoon provider checks
+
+The [review guide](../LOOKHERE.md#what-still-needs-attention) and [event source report](EVENT-SOURCES.md) include four new Taos showtimes on both sites. All 52 public entries per site had images, admission, source links and save controls. The local check found all 24 showtimes in the latest venue index. The two hosted readers still received HTTP 403. Four older classes are under the missing-date safeguard. The operator tested a local backup command with a snapshot. It has no automatic schedule.
+
+Production now has a separate managed Neon Auth configuration. Verified the ArtSouthwest display name, exact trusted domain, no localhost, email verification, signup hold and an empty anonymous session. The site remains in guest mode. Render denied the production session-secret write with HTTP 403. Gmail accepted a connection and authentication without a send. See [patron launch controls](ACCESS-NEEDED.md#patron-launch-controls) for sender, account and provider setup. The review sent no email and made no payments.
+
+Render marked the free-service incident resolved. A new practice instance started without a redeploy. The scheduled idle pause remains. WebKit and Chromium touch emulation passed on both sites, including the four new calendar dates. The route, sign-in and staff privacy suites passed 16 cases per configuration. Model ranking and embedded directions still use test responses in these checks. Real devices, native app handoff and live provider calls remain open.
+
 ## December 18 full site review
 
 [LOOKHERE.md](../LOOKHERE.md) covers the preceding 48 hours, the practice and production page directory, the journeys for each audience and the test results. It pairs all 136 venues and 48 calendar entries across the sites and links the three practice profiles and seven works. Staff previews, receipts and private records stay behind their respective sign-ins.

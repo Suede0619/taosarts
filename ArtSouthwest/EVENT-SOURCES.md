@@ -4,11 +4,19 @@ Checked December 18, 2026, in Mountain Time
 
 ArtSouthwest reads **five public calendars from four arts organizations**. The production job history shows daily checks on December 15, 16 and 17 at 5 a.m. Mountain Time. Both sites now check the calendar independently of newsletter delivery and advertising.
 
-**Four calendars refreshed from the hosted service on December 18.** The [Taos Center for the Arts calendar](https://tcataos.org/events/) returned HTTP 403 to both production and rehearsal. A separate check of its public calendar supplied all 24 performances for both sites. Those dates remain available. New dates, cancellations and changes there need a separate check until the organizer provides a feed or permits hosted requests. Staff can use **Edit listing** or **Withdraw** to correct the calendar in the meantime.
+**Four calendars refreshed from the hosted service on December 18.** The [Taos Center for the Arts calendar](https://tcataos.org/events/) returned HTTP 403 to both production and rehearsal. A separate check of its public calendar found 24 current showtimes on December 18 at 4 p.m. Mountain Time. Both sites now include all 24. New dates, cancellations and changes there need a separate check until the organizer provides a feed or permits hosted requests. Staff can use **Edit listing** or **Withdraw** to correct the calendar in the meantime.
 
-## What each calendar contributes
+## December 18 afternoon refresh
 
-The December 18 check confirmed **48 current or upcoming listings** in both production and rehearsal. Taos had 42 and Santa Fe had six. Nineteen overlapped the next seven days. Each performance counts separately so a visitor can plan for a specific showtime. These counts describe that morning’s source check and will change as venues update their programs.
+The [Taos calendar](https://artsouthwest.com/taos/whats-on) and [practice calendar](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on) now include four additional showtimes. December 30 has Club Kid at 4:30 p.m. and Bitter Christmas at 7 p.m. December 31 has Mindful Moves at 8:45 a.m. and Behemoth! at 3 p.m. The [review guide](../LOOKHERE.md#afternoon-check) links to each one.
+
+The two sites each showed **52 listings** after this check. Taos had 46 and Santa Fe had six. Of the 28 arts center listings, 24 appeared on its current index. The [Mindful Moves page](https://tcataos.org/events/classes-mindful-moves-2/) no longer showed December 19, 22, 24 or 26. Confirm those dates with the venue. The first observation started the normal 24-hour check. An omission alone does not establish a cancellation.
+
+Both hosted checks retained the HTTP 403 warning after a staff reload. The local backup uses the same trusted source and application rules, with a separate check for incomplete or paginated results. It runs on request. A test using the same data found no duplicate additions. The venue’s [RSS feed](https://tcataos.org/events/feed/) lists recent posts and lacks a full schedule.
+
+## Morning source counts
+
+The December 18 morning check found **48 current or upcoming listings** in both production and rehearsal. Taos had 42 and Santa Fe had six. Nineteen overlapped the next seven days. Each performance counts separately so a visitor can plan for a specific showtime. These counts describe that morning’s source check and will change as venues update their programs.
 
 | City | Calendar | What the check found |
 |---|---|---|
@@ -26,7 +34,7 @@ The calendar checks the five sources every morning at 5 a.m. Mountain Time. If t
 
 A complete venue listing goes straight to the calendar. Each listing carries an image, title, description, venue, street address, local dates, time or exhibition hours, admission information and a link to the organizer. When the venue gives only a start time, the listing leaves the end time open. When the organizer gives no price and a second source cannot confirm it, the listing asks visitors to check admission with the venue.
 
-The December 18 check found program photos for 46 dates. Two watercolor classes use a photograph of the Georgia O’Keeffe Museum. The image register matches each event photo to an exact program page. When the register lacks a match, the calendar uses a credited photo of the presenting institution. Staff can replace a photo and correct a listing’s text, dates, venue, image description or credit in the Editorial desk. The source credits identify where the photos came from. Reuse permissions for third-party images still need confirmation.
+The afternoon check found program photos for 50 dates. Two watercolor classes use a photograph of the Georgia O’Keeffe Museum. The image register matches each event photo to an exact program page. When the register lacks a match, the calendar uses a credited photo of the presenting institution. Staff can replace a photo and correct a listing’s text, dates, venue, image description or credit in the Editorial desk. The source credits identify where the photos came from. Reuse permissions for third-party images still need confirmation.
 
 A visitor who submits an event through the website supplies an image, permission to display it and a private contact email. Staff review those submissions before publication, even if the contributor links to a trusted venue. The website keeps the email and unapproved photo private.
 
@@ -41,7 +49,7 @@ Open [Editorial in rehearsal](https://mvp1-curator.artsouthwest.com/review?secti
 3. Make corrections and review the preview before approval. Use **Public listing** to check the result. A later revision needs approval before it replaces the published version.
 4. Use **Check calendar sources** to refresh the venue calendars. Expand a warning to see the affected source and the reason. The latest staff check remains visible after a reload until a newer check runs.
 
-Visitors can save a date from What’s On, add it to a trip in My Itineraries or browse the [Spark Lineup](https://artsouthwest.com/discover?tab=lineup). The [Patrons tab](https://curator.artsouthwest.com/review?section=patrons) counts calendar bookmarks and dated itineraries for signed-in accounts. It excludes plans saved only on a visitor’s device.
+Visitors can save a date from What’s On, add it to a route in [Saved](https://artsouthwest.com/saved#saved) or browse [Discover](https://artsouthwest.com/discover?tab=events). The [Patrons tab](https://curator.artsouthwest.com/review?section=patrons) counts calendar bookmarks and dated routes for signed-in accounts. It excludes plans saved only on a visitor’s device.
 
 ## Prices and hours
 

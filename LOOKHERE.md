@@ -8,6 +8,12 @@
 
 Use **practice** for editing, account and payment tests. Use **production** to see what a visitor sees. The two sites keep separate records. Production forms can reach real people. The practice artist site uses test payments and has outgoing artist email disabled. Use an existing test artist session if a new email link is unavailable.
 
+## Afternoon check
+
+Both sites now list **52 dates, 46 in Taos and six in Santa Fe**. [Club Kid](https://artsouthwest.com/taos/whats-on/7f36d724-33e1-43fd-a255-c9537787c158) and [Bitter Christmas](https://artsouthwest.com/taos/whats-on/abd704e2-c0a8-4178-a0be-96c348ce473a) gained December 30 showtimes. [Mindful Moves](https://artsouthwest.com/taos/whats-on/cc4103d4-82bc-40ce-b12e-c5686bc40c23) and [Behemoth!](https://artsouthwest.com/taos/whats-on/b22301ab-83db-4994-b61d-621e6d1a90e5) gained December 31 dates. Confirm the December 19, 22, 24 and 26 classes with the [organizer](https://tcataos.org/events/classes-mindful-moves-2/) before planning around them. Those four earlier dates disappeared from the venue calendar.
+
+**Production sign-in remains off.** The production identity service is ready for sender setup. The [access instructions](ArtSouthwest/ACCESS-NEEDED.md#patron-launch-controls) cover Render permissions, sender approval and project keys.
+
 ## A weekend in six steps
 
 Start with a weekend in Taos. Stay in the same browser. Each step builds on the previous one.
@@ -224,7 +230,7 @@ Sign in to the appropriate desk. Reopen the section link if sign-in returns to S
 
 ## Test results
 
-The final browser scans covered **220 practice pages and 210 production pages**. Each scan included the same 136 venue pages, 48 calendar listings and 26 entry, directory and support pages. Practice also had three artist profiles and seven available works. The production art views had no listings during this review. The account, route, swipe, artist and staff workflows had separate interactive checks.
+Before the four additional showtimes, the full browser scans covered **220 practice pages and 210 production pages**. Each scan included the same 136 venue pages, 48 calendar listings and 26 entry, directory and support pages. Practice also had three artist profiles and seven available works. The production art views had no listings during this review. The account, route, swipe, artist and staff workflows had separate interactive checks.
 
 | Automated checks | Practice | Production |
 |---|---|---|
@@ -245,16 +251,20 @@ The 222 results count both configurations. Several scenarios run in both. They i
 - **Isolated tests.** Used test records to check application recovery and uploads, approval, sales and delisting, event submission through withdrawal, sign-in code retry, account sync, private notes, sharing and offers. Simulated identity, payment and provider responses where needed. The review left real customer and editor records alone.
 - **Retests.** Two practice photos failed to decode on one pass. One production bookmark missed a five-second assertion. Both pages and both bookmarks passed three more times per site in fresh browser sessions. The final full scans recorded zero page errors. The earlier planner, route list and Lineup links also opened the intended screens on both sites. The cause of the intermittent delays remains unconfirmed.
 
+### Afternoon retest
+
+Both sites passed checks of all 52 public event pages, associated image files, prices and save controls. In WebKit with an iPhone 15 profile and Chromium with a Pixel 7 profile, the four new listings stayed in Saved after reloading. The mobile checks also covered swipe decisions, manual route edits, map pins and the share preview. The two configurations each passed 16 scheduling, account and staff privacy tests. The Maps Embed test used a simulated frame.
+
 ### What still needs attention
 
 | Area | Current limit | Next check |
 |---|---|---|
-| Practice uptime | A redeploy fixed the immediate 502. All three practice hosts depend on one free service. | Check a cold start after inactivity. Review hosting reliability before a scheduled demonstration. |
-| Patron sign-in | Practice has account sign-in. Production keeps visitor saves on the device. | Configure production authentication and verify real email delivery and cross-device recovery before promising sync. |
+| Practice uptime | [Render resolved the incident](https://status.render.com/incidents/lylmjyylqr15). A fresh instance started without a redeploy. | [Free hosting](https://render.com/docs/free) still pauses after 15 idle minutes. Check it ahead of a demonstration. |
+| Patron sign-in | The new production identity service accepts an anonymous session check. Render refused the session-secret write. | [Grant the required permission](ArtSouthwest/ACCESS-NEEDED.md#give-the-release-operator-access-to-save-the-session-secret), approve a sender and verify login on two devices. |
 | Spark and maps | Both sites use the catalog scheduler and street previews with numbered pins. Open in Google Maps provides directions. Generative ranking and Google Maps Embed are unconfigured. | Test each provider with its own project key and limits. Keep the catalog fallback. Voice remains a later proposal. |
-| Imported events | The hosted importer gets HTTP 403 from Taos Center for the Arts. Its 24 dates came from a separate check. | Check cancellations and new dates directly until an authorized feed works. Confirm third-party photo permissions. |
-| Sales and delivery | Collector payments and automated seller tools remain in testing. | This pass did not charge a card, send live mail or texts, publish a campaign or invoke a paid model. Verify those integrations separately before launch. |
-| Devices | Browser checks used Chromium at simulated screen widths. | Check a physical iPhone and Android phone for camera upload, touch gestures, native sharing, location prompts and navigation app handoff. |
+| Imported events | Both hosted readers still get HTTP 403 from Taos Center for the Arts. A separate local check covered the 24 current showtimes. | Recheck the four missing classes after a day. Confirm third-party photo permissions. [Source report](ArtSouthwest/EVENT-SOURCES.md) |
+| Sales and delivery | The SMTP server accepted authentication. No test message went out. Collector payments and automated seller tools remain in testing. | Confirm test inboxes before checking delivery. Live payments need seller and financial approval. |
+| Devices | The browser checks used desktop and mobile emulation. | Check a physical iPhone and Android phone for camera upload, touch gestures, native sharing, location prompts and navigation app handoff. |
 
 ### Release record
 
@@ -333,26 +343,26 @@ Dates and times use Mountain Time. Open a multi-day listing for daily hours and 
 </details>
 
 <details>
-<summary>What’s On (42)</summary>
+<summary>What’s On (46)</summary>
 
 | Program, date and venue | Practice | Production |
 |---|---|---|
 | **Unearthing Futures / Desenterrando Futuros**<br>Jun 27, 2026 to Feb 28, 2027 · Harwood Museum of Art | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/3b0875d5-c5f6-4e40-80f5-a6102bd87238) | [Production](https://artsouthwest.com/taos/whats-on/13af3bc6-6cee-4c34-97c7-f17e01160b8d) |
 | **Taos Mountain Dance Academy: The Velveteen Rabbit**<br>Dec 18, 2026 · 6:00 pm · Taos Center for the Arts | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/005ca6ef-4df3-4dc2-bbd5-4e1e236c9217) | [Production](https://artsouthwest.com/taos/whats-on/2e89cbb5-7850-46e5-b0da-f833f9048aa7) |
-| **Classes: Mindful Moves**<br>Dec 19, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/8e487edd-fc46-46f2-824e-e300e77ba153) | [Production](https://artsouthwest.com/taos/whats-on/ca70f9fd-dfa2-465c-8495-7f1ae95868cb) |
+| **Classes: Mindful Moves** · Confirm with venue<br>Dec 19, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/8e487edd-fc46-46f2-824e-e300e77ba153) | [Production](https://artsouthwest.com/taos/whats-on/ca70f9fd-dfa2-465c-8495-7f1ae95868cb) |
 | **Taos Mountain Dance Academy: The Velveteen Rabbit**<br>Dec 19, 2026 · 1:00 pm · Taos Center for the Arts | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/94355149-cec7-41cd-aff1-f680c29ee13b) | [Production](https://artsouthwest.com/taos/whats-on/2eaa48ed-d369-4534-b3ef-49e652e4ffeb) |
 | **Taos Mountain Dance Academy: The Velveteen Rabbit**<br>Dec 19, 2026 · 6:00 pm · Taos Center for the Arts | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/77cafd2a-dfcc-4840-bca0-273ae739db05) | [Production](https://artsouthwest.com/taos/whats-on/7407ac40-f997-4dba-9840-9923a292d36b) |
 | **Movie: The Muppet Christmas Carol**<br>Dec 20, 2026 · 2:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/afe0696e-0143-406e-b698-26493c0115b8) | [Production](https://artsouthwest.com/taos/whats-on/b8b880d4-29af-481a-9e6e-51117a73ed59) |
 | **Movie: The Only Living Pickpocket in New York**<br>Dec 20, 2026 · 4:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/4caf68e5-1578-47ad-a11f-9e59327d519f) | [Production](https://artsouthwest.com/taos/whats-on/cdcc6632-b899-49dd-9b49-4ab15bdf9c73) |
 | **Movie: The Muppet Christmas Carol**<br>Dec 21, 2026 · 5:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/2c1830bd-8e83-47c6-be7a-d379b7e5fa7d) | [Production](https://artsouthwest.com/taos/whats-on/c4ec06b3-7e98-42eb-b3ce-cf3dbeba1626) |
 | **Movies on the Big Screen: Bitter Christmas**<br>Dec 21, 2026 · 7:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/3380d92e-4efe-4521-bcc5-8d000826419a) | [Production](https://artsouthwest.com/taos/whats-on/04f8bfe2-aa87-4501-8163-a403ff16e434) |
-| **Classes: Mindful Moves**<br>Dec 22, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/02eb6f3e-057e-4ca0-810f-baada18ec1f4) | [Production](https://artsouthwest.com/taos/whats-on/7c68a334-283d-47de-ae2d-55831ebe8224) |
+| **Classes: Mindful Moves** · Confirm with venue<br>Dec 22, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/02eb6f3e-057e-4ca0-810f-baada18ec1f4) | [Production](https://artsouthwest.com/taos/whats-on/7c68a334-283d-47de-ae2d-55831ebe8224) |
 | **2026 Rita O’Connell’s Christmas Eve Eve Espectacular**<br>Dec 23, 2026 · 5:30 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/c9a136d5-4b38-4dee-9b7a-0bbe4aebe9bd) | [Production](https://artsouthwest.com/taos/whats-on/63629e3f-9cef-46b5-8710-cacd034cee56) |
 | **2026 Rita O’Connell’s Christmas Eve Eve Espectacular**<br>Dec 23, 2026 · 8:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/3df587db-00f7-4d7e-88d3-863f05463243) | [Production](https://artsouthwest.com/taos/whats-on/dde9afaf-d0db-4de2-baed-97ce05baa41b) |
-| **Classes: Mindful Moves**<br>Dec 24, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/cdb813c2-cd6c-48d9-8f38-9d7c07ba4a0d) | [Production](https://artsouthwest.com/taos/whats-on/5659177c-9c92-4e26-9d20-e2823c316a68) |
+| **Classes: Mindful Moves** · Confirm with venue<br>Dec 24, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/cdb813c2-cd6c-48d9-8f38-9d7c07ba4a0d) | [Production](https://artsouthwest.com/taos/whats-on/5659177c-9c92-4e26-9d20-e2823c316a68) |
 | **Movies on the Big Screen: Behemoth!**<br>Dec 24, 2026 · 12:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/d14051a1-f198-4522-81c6-ae64e8d69c84) | [Production](https://artsouthwest.com/taos/whats-on/5fb9e2a0-eabd-4930-9350-0dc079650da9) |
 | **Movies on the Big Screen: Club Kid**<br>Dec 24, 2026 · 2:30 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/552143d9-e6c4-4216-9e8b-631fd9773890) | [Production](https://artsouthwest.com/taos/whats-on/05e4b0e0-de94-4a88-8c2f-b92d88cef1cd) |
-| **Classes: Mindful Moves**<br>Dec 26, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/5cd3c572-9653-40c4-9c26-26204a0719a0) | [Production](https://artsouthwest.com/taos/whats-on/7a511666-8057-4655-bfe4-4f9a3a1475c9) |
+| **Classes: Mindful Moves** · Confirm with venue<br>Dec 26, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/5cd3c572-9653-40c4-9c26-26204a0719a0) | [Production](https://artsouthwest.com/taos/whats-on/7a511666-8057-4655-bfe4-4f9a3a1475c9) |
 | **Max Gomez & Friends Winter ‘26 Concert**<br>Dec 26, 2026 · 7:30 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/2fe78644-cb33-490c-9438-178c0dd37eed) | [Production](https://artsouthwest.com/taos/whats-on/31f45cd6-0266-4a96-898b-2aef6f5606aa) |
 | **Movies on the Big Screen: Behemoth!**<br>Dec 27, 2026 · 1:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/af2b6053-f5b5-4760-ba17-fe2d77ed8a87) | [Production](https://artsouthwest.com/taos/whats-on/8f60ef27-ad78-4773-9067-87f88162950c) |
 | **Movie: The Only Living Pickpocket in New York**<br>Dec 27, 2026 · 3:15 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/6dad374a-1788-4abd-a371-9b8cd49ffdbb) | [Production](https://artsouthwest.com/taos/whats-on/6e612cb1-fa74-44f5-a723-79fca4cfae9c) |
@@ -362,6 +372,10 @@ Dates and times use Mountain Time. Open a multi-day listing for daily hours and 
 | **Movies on the Big Screen: Paper Tiger**<br>Dec 28, 2026 · 7:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/9f6f8624-0164-41f1-b65f-62e4aba72599) | [Production](https://artsouthwest.com/taos/whats-on/23ff8726-3305-4452-ae40-867276bf26b5) |
 | **Classes: Mindful Moves**<br>Dec 29, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/5e42f77d-69cd-4293-9b20-2086c4d46378) | [Production](https://artsouthwest.com/taos/whats-on/aeb32eb1-98ee-4d9b-a69b-a08a496f540f) |
 | **Movies on the Big Screen: Paper Tiger**<br>Dec 29, 2026 · 7:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/7feea2c8-b7f1-47cb-abde-37445ef90311) | [Production](https://artsouthwest.com/taos/whats-on/4a28346f-8877-4d0c-bd08-7a4f2a6d470e) |
+| **Movies on the Big Screen: Club Kid**<br>Dec 30, 2026 · 4:30 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/71db81f3-497f-4568-bb6a-c4f1abfa8547) | [Production](https://artsouthwest.com/taos/whats-on/7f36d724-33e1-43fd-a255-c9537787c158) |
+| **Movies on the Big Screen: Bitter Christmas**<br>Dec 30, 2026 · 7:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/dd443f1c-de4d-4456-9d0d-c3ac6d4d58d5) | [Production](https://artsouthwest.com/taos/whats-on/abd704e2-c0a8-4178-a0be-96c348ce473a) |
+| **Classes: Mindful Moves**<br>Dec 31, 2026 · 8:45 am · Encore Gallery | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/e3ccf9bb-c624-436c-874a-cf1469497682) | [Production](https://artsouthwest.com/taos/whats-on/cc4103d4-82bc-40ce-b12e-c5686bc40c23) |
+| **Movies on the Big Screen: Behemoth!**<br>Dec 31, 2026 · 3:00 pm · TCA Theater | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/1bb6b4e0-e67e-486a-ac44-c28ab0bef75f) | [Production](https://artsouthwest.com/taos/whats-on/b22301ab-83db-4994-b61d-621e6d1a90e5) |
 | **Slow Art**<br>Jan 21, 2027 · 12:00 pm · Harwood Museum of Art | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/ad263c8b-d276-4f06-a3e4-cbc7278bc948) | [Production](https://artsouthwest.com/taos/whats-on/222f7cd7-1b0d-44b8-8ef5-ee570d91a559) |
 | **Exhibition Tour**<br>Jan 22, 2027 · 2:00 pm · Harwood Museum of Art | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/4a6f218b-524c-41f4-9941-6cb5ccbf8bf0) | [Production](https://artsouthwest.com/taos/whats-on/dc7e1601-ebb2-4a7d-8458-43683648ccab) |
 | **"Unearthing Futures / Desenterrando Futuros" Book Launch**<br>Jan 23, 2027 · 6:00 pm · Harwood Museum of Art | [Practice](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/whats-on/7b02e4a6-c5c8-4bd8-9b72-5bb069503aec) | [Production](https://artsouthwest.com/taos/whats-on/99ddfa82-2b11-4d04-b922-12ad9f4cc503) |

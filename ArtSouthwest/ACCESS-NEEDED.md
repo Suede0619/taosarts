@@ -2,6 +2,31 @@
 
 The [launch checklist](MVP-LAUNCH.md) lists the remaining owner actions for the mobile concierge, calendar, Mailchimp, and Stripe Connect pilot. The artist intake email setup below is complete.
 
+## Patron launch controls
+
+December 18, 2026 · The public site still supports guest saves. Practice supports accounts. These instructions cover the remaining provider decisions. Keep passwords, tokens, API keys and email codes out of chat, issue trackers and Git.
+
+### Give the release operator access to save the session secret
+
+1. Open [Render Account Settings](https://dashboard.render.com/u/settings) and find **API Keys**. Select the gear beside the existing ArtSouthwest release key. [Render explains how to change permissions](https://render.com/docs/api-keys#change-key-permissions).
+2. Find **Environment variables and secret files**. The current key reads settings and deploys releases. A production environment write returned HTTP 403. Select **Read & write** for the production service if the dashboard offers that scope. Keep unrelated permissions unchanged. If only broader workspace access is available, stop and review that scope before granting it.
+3. Select **Save changes** and tell the operator the permission changed. The key value stays private. Alternatively, keep the key read-only and have an authorized administrator enter the settings in [production Environment](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/env).
+
+### Finish production patron sign-in
+
+1. Approve a dedicated transactional sender or approve the existing ArtSouthwest Gmail account for this additional use. Using the existing account gives Neon Auth access to its SMTP credential. The current artist and curator mail service remains separate. Identify the internal inboxes authorized for a limited code delivery test.
+2. The operator has prepared the production [Neon Auth](https://console.neon.tech/) branch with the **ArtSouthwest** name, the exact catalog origin, verification codes and localhost disabled. Keep signup on hold until the approved sender is connected. Under **Settings → Better Auth**, choose a custom email provider and verify delivery to an approved test inbox. See the [Neon production checklist](https://neon.com/docs/auth/production-checklist).
+3. The operator generates a new production-only `MOBILE_AUTH_COOKIE_SECRET` and uses the production branch’s `MOBILE_AUTH_URL`. Keep the existing practice values separate. Verify the approved sender and sign-up configuration before activating the public form. Deploy the tested release with the new settings. Restore device-only mode if login fails.
+4. On [Account](https://artsouthwest.com/saved#account), request one code and enter it on that device. Sign in from a second browser with a fresh code. Check a test bookmark, a named route, sign-out and isolation of a private photo. Stop on a missing code, another user’s records or a failed logout. Never forward a code.
+
+### Connect Spark and Maps
+
+1. Open [practice Environment](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/env). Select **Edit → Add Environment Variable**. Use an approved provider project and spending limit. Record only the variable names in shared notes. [Render setup](https://render.com/docs/configure-environment-variables)
+2. For Spark, use an [OpenAI API project key](https://platform.openai.com/api-keys) authorized for the Responses API. Save it as `ITINERARY_OPENAI_API_KEY`. Check the project’s [API billing](https://platform.openai.com/settings/organization/billing/overview) first. [ChatGPT and API billing are separate](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform). Keep personal CLI sessions off the server.
+3. For the embedded map, open [Google Cloud Credentials](https://console.cloud.google.com/apis/credentials). Select a billing-enabled project and enable **Maps Embed API**. Create a browser key. Restrict it to **Websites** with `https://artsouthwest-mvp1-rehearsal.onrender.com/*` and limit the API to **Maps Embed API**. Save as `GOOGLE_MAPS_EMBED_KEY`. This key reaches the browser, so verify both restrictions. [Google setup](https://developers.google.com/maps/documentation/embed/get-api-key)
+4. Use **Save only**. Coordinate the practice deployment with the operator. Check [Spark](https://artsouthwest-mvp1-rehearsal.onrender.com/routes) in both cities, including a lunch request, route order, directions, provider failures and the external map link. Confirm a live model response before labeling a route AI-assisted.
+5. After practice passes, use separate production keys in [production Environment](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/env). Restrict the map key to `https://artsouthwest.com/*`. Stop if either service asks for a new payment method or an unapproved charge.
+
 ## Live artist review email
 
 **Tasks 1 and 2 are complete.** The replacement key can read `artsouthwest-web` and its environment settings. Gmail sends the intake receipts and curator alerts. The original recovery steps are available below for credential changes.
