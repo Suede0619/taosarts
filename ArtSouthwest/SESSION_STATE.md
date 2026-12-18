@@ -1,5 +1,9 @@
 # ArtSouthwest handoff
 
+## December 17 visitor sign-in emails
+
+The [rehearsal site](https://artsouthwest-mvp1-rehearsal.onrender.com/) now uses **ArtSouthwest** as the [Neon Auth application name](https://neon.com/docs/reference/api/auth/update-neon-auth-config) for visitor emails. The branch configuration confirms the new capitalization. The sender address and sign-in URL are unchanged. No test email was sent.
+
 ## December 17 venue detail pages
 
 Galleries, Experiences, Dining and Lodging now show a red area label above the 48-pixel venue name beside the photo. The title starts the first sentence when the copy opens with that name. A short red rule separates contact details from the description. Catalog breadcrumbs link to the city and, on detail pages, the parent section. The sun and wordmark stay in the header and footer.
