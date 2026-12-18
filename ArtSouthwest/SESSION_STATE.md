@@ -1,5 +1,11 @@
 # ArtSouthwest handoff
 
+## December 17 venue detail pages
+
+Galleries, Experiences, Dining and Lodging now show a red area label above the 48-pixel venue name beside the photo. The title starts the first sentence when the copy opens with that name. A short red rule separates contact details from the description. Catalog breadcrumbs link to the city and, on detail pages, the parent section. The sun and wordmark stay in the header and footer.
+
+[Rehearsal](https://dashboard.render.com/web/srv-dcb0lnbrjlhs73bimbd0/deploys/dep-dcibfdflot8c73a6aln0) pairs [catalog 81755ef](https://github.com/Suede0619/sw-arts-website/commit/81755ef4605dfc81337a60e9c170e818dd7f4347) with [intake d75e8c7](https://github.com/Suede0619/asw_artist_webform/commit/d75e8c7dc50f451b53f4643e978b7464de31bac7). [Production](https://dashboard.render.com/web/srv-dc3sb8rl550s73ff5fq0/deploys/dep-dcibftegekts73ef1rug) pairs [catalog dc92e49](https://github.com/Suede0619/sw-arts-website/commit/dc92e4932cd4224ccf8e40565e947551a24965ba) with [intake dc1014b](https://github.com/Suede0619/asw_artist_webform/commit/dc1014b7ebca5f286950b7fdbb8ca38dfc66233b). Both releases passed catalog, backend and browser tests. Checks covered all 136 venue pages and eight directories. Hosted checks included phone and desktop layouts in both cities. The [directory rotation](#december-17-rehearsal-directory-rotation) remains on rehearsal only.
+
 ## December 17 rehearsal directory rotation
 
 [Taos galleries](https://artsouthwest-mvp1-rehearsal.onrender.com/taos/galleries) and [Santa Fe galleries](https://artsouthwest-mvp1-rehearsal.onrender.com/santa-fe/galleries) change the spotlight at midnight, 6 a.m., noon and 6 p.m. Mountain Time. Galleries, Experiences, Dining and Lodging each change their listing order at local midnight. Only galleries feature a spotlight. Pages already open stay in place. The first complete cycle starts December 18. With a stable roster, each venue gets every rank in one pass and each gallery gets every time slot in four passes.
